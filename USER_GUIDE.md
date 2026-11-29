@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 19
+version: 20
 ---
 
 # Welcome
@@ -25,7 +25,7 @@ This user guide covers the *Beta-1* release, which is known to contain both defe
 
 In *Beta-1*:
 
-- The mobile app runs on iPhone. iPad and Android come later.
+- The mobile app runs on iPhone. It also runs on iPad, with the iPhone's layout (used by the message board in **Tutorial 8**). Android comes later.
 - Some parts of this guide describe *RacerX* as it's meant to work, and you may find a step that doesn't match what you see. That's one of the things the beta is for.
 - Keep your own copy of any data you can't afford to lose.
 
@@ -659,6 +659,68 @@ If records from another device seem to be missing:
 
 **Beta testers:** tell us where you got stuck, what was unclear, and how long it really took.
 
+## Tutorial 8: A message board on a tablet
+
+Video: coming soon
+
+**Goal:** set up the Message Board example: a tablet on the wall or on a stand that shows messages from family to someone who lives on their own, such as a parent in assisted living. They only read it, and there's nothing on the screen to tap. The family posts messages from their own phones and computers.
+
+Time: about 30 minutes
+
+You'll need: a cloud storage account (Dropbox, OneDrive or iCloud Drive); a computer or iPhone to post from; and for the board, an iPad on a stand or wall mount, always plugged in. You can try the board on an iPhone first. The iPad needs **its own** cloud account (for example a new Apple Account), not yours.
+
+### Part 1: Create the Message Board
+
+1. **＋ Add App** → **Create a new app** → **Examples** → **Message Board**, with the sample data.
+2. **2. Name**: keep **Message Board**, or name it for the person (**Mom's Board**). **3. Storage**: your cloud storage.
+3. Click **Deploy**, open the app, and under **Reports** click **Message Board**.
+
+**Check your result:** the board shows each message as one line of large text with a big emoji in front, under **Messages**, **Coming up** and **Reminders**. The sample reminders show only at their time of day: lunch from 11 am, evening pills from 5 pm, and the hair appointment from 8 am on this day of the week.
+
+### Part 2: Post a message
+
+1. Click **Messages**, then **+ New**.
+2. Type the **Message** in plain words, for example *Lisa is bringing flowers on Sunday*.
+3. Type one **Emoji**. On a Mac, Control-Command-Space opens the emoji picker; on Windows, the Windows key and the period key; on an iPhone, the 😀 key on the keyboard.
+4. Choose a **Section**. Left empty, the message goes under **Messages**.
+5. **Post at** is already now. Set it later to write a message ahead of time; it appears then.
+6. Set **Expires** to when it should disappear (for example Sunday evening), or leave it empty to keep it up until you delete it.
+7. Click **Save**, then open the **Message Board** report.
+
+**Check your result:** your message is on the board. To change or remove it, edit or delete the record: the board follows within about a minute.
+
+### Part 3: A reminder that repeats
+
+1. **+ New** message: *Time for your afternoon walk*, emoji 🚶, Section **Reminders**.
+2. **Post at**: today, a few minutes from now. **Repeats**: **Every day**. **Show for (hours)**: 1.
+3. **Save**, and open the board.
+
+**Check your result:** the reminder appears at the time you chose and goes an hour later, and it does the same every day. **Every week** works the same way, on the weekday of **Post at**. An **Expires** date stops it repeating.
+
+### Part 4: Share the board with the tablet
+
+Share the app with the tablet's own account as **Read-Only**, the same way as in **Tutorial 4** (for iCloud Drive, choose **View only** when you share the folder). Then, on the tablet, join it: **Add App** → **Join someone else's app**.
+
+Read-Only means nothing on the tablet can change or delete a message, whoever picks it up. To shut the tablet out, remove its account from the app's **Sharing**.
+
+### Part 5: Full window, and keep it on
+
+1. On the tablet, open the app, then the **Message Board** report.
+2. Tap **⛶** (**Full window**) at the top right. The top bar, the menu and the status bar disappear and the board fills the screen. Taps and swipes do nothing.
+3. In the tablet's **Settings** → **Display & Brightness**, set **Auto-Lock** to **Never**. Keep it plugged in: a dead battery would leave a blank screen.
+
+To leave full window, press and hold anywhere on the screen for 2 seconds, then tap **Exit full window** at the top. If the tablet restarts, *RacerX* opens the board in full window again.
+
+**Check your result:** post a message from your own phone or computer. It appears on the tablet within about two minutes, without anyone touching it. If the tablet loses its connection, it keeps showing the messages it has.
+
+### What you learned
+
+- Building a report from large-text lists (` ```report list `), and that reports keep themselves current.
+- Messages that appear and disappear on their own (**Post at**, **Expires**), and reminders that repeat.
+- Sharing a Read-Only display with its own account, and showing a report in full window on an iPad or iPhone.
+
+**Beta testers:** tell us where you got stuck, what was unclear, and how long it really took.
+
 # Using Apps
 
 ## Apps, tables and records
@@ -699,7 +761,9 @@ A record can also show related records: a company, for example, lists its contac
 
 ## Reports
 
-A report is a page in an app: text (headings, lists, bold and so on) mixed with **report blocks** that run a query and show the results as a table. Reports are listed under **Reports** in the app's left panel. Every report block runs each time the report is shown, so it always shows current data.
+A report is a page in an app: text (headings, lists, bold and so on) mixed with **report blocks** that run a query and show the results as a table. Reports are listed under **Reports** in the app's left panel. Every report block runs each time the report is shown, and again whenever a sync brings new data and once a minute while it's open, so it always shows current data.
+
+**Full window (iPhone and iPad).** On a report, **⛶** at the top right hides the top bar, the menu and the status bar, and the report fills the screen; touches do nothing. Press and hold for 2 seconds to show **Exit full window**. The device remembers it, so after a restart the report opens in full window again. **Tutorial 8** uses this for a message board on a tablet.
 
 Owners write reports in the Schema Editor (see **Designing reports**). **Tutorial 5** builds one step by step.
 
@@ -810,6 +874,8 @@ ORDER BY t."name"
 ````
 
 The easiest way to get one is **Copy SQL**, in a list (it copies the list as you see it, sorted and filtered) or in the SQL Viewer. Paste it into the source.
+
+**Lists instead of tables.** Write **report list** on the opening line (three backticks, then *report list*) and each row shows as one line of large text, with no table around it. If the first column holds only an emoji, it's drawn larger still. A list with no rows shows nothing at all. The Message Board example (**Tutorial 8**) is built this way.
 
 **{me}** in a report's SQL stands for the account viewing it, for example *WHERE created_by = {me}* for "what I created".
 
