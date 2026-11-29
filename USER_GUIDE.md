@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 20
+version: 21
 ---
 
 # Welcome
@@ -683,7 +683,7 @@ You'll need: a cloud storage account (Dropbox, OneDrive or iCloud Drive); a comp
 2. Type the **Message** in plain words, for example *Lisa is bringing flowers on Sunday*.
 3. Type one **Emoji**. On a Mac, Control-Command-Space opens the emoji picker; on Windows, the Windows key and the period key; on an iPhone, the 😀 key on the keyboard.
 4. Choose a **Section**. Left empty, the message goes under **Messages**.
-5. **Post at** is already now. Set it later to write a message ahead of time; it appears then.
+5. **Post at** is already now (in the Schema Editor, a date or date & time field can be set to **Default: now**). Set it later to write a message ahead of time; it appears then.
 6. Set **Expires** to when it should disappear (for example Sunday evening), or leave it empty to keep it up until you delete it.
 7. Click **Save**, then open the **Message Board** report.
 
@@ -706,10 +706,11 @@ Read-Only means nothing on the tablet can change or delete a message, whoever pi
 ### Part 5: Full window, and keep it on
 
 1. On the tablet, open the app, then the **Message Board** report.
-2. Tap **⛶** (**Full window**) at the top right. The top bar, the menu and the status bar disappear and the board fills the screen. Taps and swipes do nothing.
+2. Tap **⛶** (**Full window**) at the top right. The top bar, the menu and the status bar disappear and the board fills the screen.
 3. In the tablet's **Settings** → **Display & Brightness**, set **Auto-Lock** to **Never**. Keep it plugged in: a dead battery would leave a blank screen.
+4. If the screen is too bright at night, use the iPad's own settings: **Night Shift** and **Auto-Brightness** (**Display & Brightness**), or **Screen Time** → **Downtime** to darken it overnight.
 
-To leave full window, press and hold anywhere on the screen for 2 seconds, then tap **Exit full window** at the top. If the tablet restarts, *RacerX* opens the board in full window again.
+To leave full window, tap anywhere on the screen, then tap **Exit full window** at the top (it goes away again after a few seconds). If the tablet restarts, *RacerX* opens the board in full window again.
 
 **Check your result:** post a message from your own phone or computer. It appears on the tablet within about two minutes, without anyone touching it. If the tablet loses its connection, it keeps showing the messages it has.
 
@@ -763,7 +764,7 @@ A record can also show related records: a company, for example, lists its contac
 
 A report is a page in an app: text (headings, lists, bold and so on) mixed with **report blocks** that run a query and show the results as a table. Reports are listed under **Reports** in the app's left panel. Every report block runs each time the report is shown, and again whenever a sync brings new data and once a minute while it's open, so it always shows current data.
 
-**Full window (iPhone and iPad).** On a report, **⛶** at the top right hides the top bar, the menu and the status bar, and the report fills the screen; touches do nothing. Press and hold for 2 seconds to show **Exit full window**. The device remembers it, so after a restart the report opens in full window again. **Tutorial 8** uses this for a message board on a tablet.
+**Full window (iPhone and iPad).** On a report, **⛶** at the top right hides the top bar, the menu and the status bar, and the report fills the screen. Tap anywhere to show **Exit full window**. The device remembers it, so after a restart the report opens in full window again. **Tutorial 8** uses this for a message board on a tablet.
 
 Owners write reports in the Schema Editor (see **Designing reports**). **Tutorial 5** builds one step by step.
 
