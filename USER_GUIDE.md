@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 22
+version: 23
 ---
 
 # Welcome
@@ -675,18 +675,18 @@ You'll need: a cloud storage account (Dropbox, OneDrive or iCloud Drive); a comp
 2. **2. Name**: keep **Message Board**, or name it for the person (**Mom's Board**). **3. Storage**: your cloud storage.
 3. Click **Deploy**, open the app, and under **Reports** click **Message Board**.
 
-**Check your result:** the board is one list: each message is one line of large text with a big emoji in front. The hair appointment has no emoji, and its text still lines up with the others.
+**Check your result:** the board is one list: each message is one line of large text with a big emoji in front. The hair appointment has no emoji, and its text still lines up with the others. The Christmas message isn't there: it's set to **Hide**.
 
 ### Part 2: Post a message
 
 1. Click **Messages**, then **+ New**.
 2. Type the **Message** in plain words, for example *Lisa is bringing flowers on Sunday*.
 3. Click **Emoji** and pick one from the picker (the same one you use for an app's icon); **×** clears it. On an iPhone or iPad, type one with the 😀 key on the keyboard. You can leave it empty.
-4. **Post at** is already now (in the Schema Editor, a date or date & time field can be set to **Default: now**). Set it later to write a message ahead of time; it appears then.
-5. Set **Expires** to when it should disappear (for example Sunday evening), or leave it empty to keep it up until you delete it.
+4. **On the board** is already on **Show**.
+5. **Post at** is already now (in the Schema Editor, a date or date & time field can be set to **Default: now**). Set it later to write a message ahead of time; it appears then.
 6. Click **Save**, then open the **Message Board** report.
 
-**Check your result:** your message is on the board. To change or remove it, edit or delete the record: the board follows within about a minute.
+**Check your result:** your message is on the board. To take it down, set **On the board** to **Hide** (it's kept, to show again later) or delete it: the board follows within about a minute.
 
 ### Part 3: Share the board with the tablet
 
@@ -708,7 +708,7 @@ To leave full window, tap anywhere on the screen, then tap **Exit full window** 
 ### What you learned
 
 - Building a report from large-text lists (` ```report list `), and that reports keep themselves current.
-- Messages that appear and disappear on their own (**Post at**, **Expires**), and the **Emoji** field.
+- Messages that appear on their own (**Post at**), **Show** / **Hide**, and the **Emoji** field.
 - Sharing a Read-Only display with its own account, and showing a report in full window on an iPad or iPhone.
 
 **Beta testers:** tell us where you got stuck, what was unclear, and how long it really took.
@@ -811,7 +811,7 @@ Select a table on the left. It has three tabs: **Fields**, **Record form** and *
 | **Emoji** | One emoji, picked from the same picker as an app's icon (on an iPhone or iPad, typed with the emoji keyboard) |
 | **Number** | Numbers |
 | **Date** / **Date & Time** | Dates, with a date picker |
-| **Select** | A choice from a list; type the options as *Option 1, Option 2…* |
+| **Select** | A choice from a list; type the options as *Option 1, Option 2…*. Under them, **Show as** picks a dropdown or **Radio buttons**, and **Default** the option a new record starts with |
 | **Checkbox** | Yes or no |
 | **Lookup** | A link to a record in another table (or the same table) |
 | **User** | A person |
@@ -878,7 +878,6 @@ The easiest way to get one is **Copy SQL**, in a list (it copies the list as you
 
 **⚙️ Settings:**
 
-- **Name and icon**: the app's name and its icon (click the icon to change it).
 - **Description**.
 - **Check for changes**: how often the app checks its storage. **While in front: every … seconds** (blank is the default: 5 minutes on Dropbox, 10 on OneDrive; 0 means only when the app opens) and **While in the background: every … seconds** (blank or 0 is off, the default). These apply to every device that uses the app.
 
@@ -1093,7 +1092,7 @@ Each app has a **⋮** menu. What's in it depends on your role and the storage:
 | Item | Who | What it does |
 |---|---|---|
 | **👥 Sharing** | Owner (cloud apps); Read-Write members if the owner allows it | Opens the Sharing panel |
-| **ℹ️ App info…** | Everyone | Where the app lives, its folder, tables, last sync, and which design revision this device has |
+| **ℹ️ App info…** | Everyone | Where the app lives, its folder, tables, last sync, and which design revision this device has. The owner also renames the app and changes its icon here |
 | **↺ Re-download all data** | Everyone (cloud apps) | Fetches the app's data again and merges it in |
 | **✏️ Schema Editor** | Owner | Design the app |
 | **➡ Import Data from CSVs** / **⬅ Export Data to CSVs** | Owner | Add rows from CSV files; write the data to CSV files |
@@ -1419,7 +1418,7 @@ If the second fails, delete `backend\node_modules` and run `build.ps1` again.
 
 **Sync Dashboard.** The first place to look: each app's status, **Last checked**, the problem under it in red (point at it for details), and the **Sync Log** and **Notifications**.
 
-**App info.** **Manage Apps** → **⋮** → **ℹ️ App info…**: where the app lives, its folder, its tables, its last sync, and which design revision this device has against the cloud's.
+**App info.** **Manage Apps** → **⋮** → **ℹ️ App info…**: where the app lives, its folder, its tables, its last sync, and which design revision this device has against the cloud's. For the owner, the app's name and icon are at the top: change the name or click the icon, then **Save**.
 
 **SQL Viewer.** Read-only queries on the local database. Useful ones:
 
