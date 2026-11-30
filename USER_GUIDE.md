@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 23
+version: 24
 ---
 
 # Welcome
@@ -210,6 +210,8 @@ To share a cloud app later, open **Manage Apps**, choose **Sharing** from the ap
 While the phone is offline, its apps keep working with the copy on the phone; changes upload once it's back online.
 
 **Manage Apps** on the iPhone lets you **Open** an app, see **App info…**, **Re-download all data**, and **Remove from this device** (the cloud copy and other devices keep it). Deleting an app for everyone is done on a computer.
+
+**View only.** When an app is shared with you as **Read-Only** (in iCloud Drive, *View only*), the iPhone shows **View only** under the app's name and leaves out **+**, **Edit**, **Delete** and the message box: you can read everything, not change it. If a change was made on the iPhone anyway, the next sync says it wasn't saved; **App info → Re-download all data** puts the app back as it really is.
 
 # Tutorials
 
