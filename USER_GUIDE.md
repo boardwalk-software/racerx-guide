@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 24
+version: 25
 ---
 
 # Welcome
@@ -119,7 +119,7 @@ On a computer, the window has a **sidebar** on the left and **tabs** across the 
 |---|---|
 | **＋ Add App** | Create an app, add the apps you use on your other devices, or join an app someone shared with you |
 | **✏️ Manage Apps** | Every app on this device, with its menu (**⋮**) for sharing, design, import/export and deleting |
-| **🔑 API Keys** | Your own AI provider keys, for the AI features |
+| **🔑 AI Keys** | Your own AI provider keys, for the AI features |
 | **SQL Viewer** | Query the data with SQL |
 | **Sync Dashboard** | How each app is syncing. Its dot is green when all is well and red when something needs attention |
 | **📖 User Guide** | This guide |
@@ -570,7 +570,7 @@ You'll need: an API key from one AI provider (Claude from Anthropic, OpenAI, or 
 
 ### Part 1: Add your key
 
-1. In the sidebar, click **🔑 API Keys**.
+1. In the sidebar, click **🔑 AI Keys**.
 2. Pick a provider. If you don't have a key yet, click **Get API key ↗**: the provider's page opens in your browser (console.anthropic.com, platform.openai.com/api-keys or aistudio.google.com/app/apikey).
 3. Create a key there, copy it, paste it into the box and click **Save**.
 
@@ -889,7 +889,7 @@ The easiest way to get one is **Copy SQL**, in a list (it copies the list as you
 
 ## The AI Assistant
 
-The AI Assistant changes an app's design from a plain-English description. It needs your own AI provider key (see **API keys**).
+The AI Assistant changes an app's design from a plain-English description. It needs your own AI provider key (see **AI keys**).
 
 1. In the Schema Editor, click **✨ AI**. The **✨ AI Assistant** panel opens on the right; drag the bar between them to resize it. (It isn't available on the Data Model and Revision pages.)
 2. Choose the **AI provider**: **Claude**, **OpenAI** or **Gemini**. Providers without a key are marked.
@@ -1136,9 +1136,9 @@ Invited people show as **Pending** until they accept. Change someone's access wi
 
 **When an owner deletes an app,** members' devices remove it at their next check and show a notification (also kept in the Sync Dashboard's **Notifications**).
 
-## API keys
+## AI keys
 
-The AI features (the Schema Editor's **✨ AI** Assistant and the SQL Viewer's **✦ Generate**) use your own key from an AI provider. Add one with **🔑 API Keys** in the sidebar:
+The AI features (the Schema Editor's **✨ AI** Assistant and the SQL Viewer's **✦ Generate**) use your own key from an AI provider. Add one with **🔑 AI Keys** in the sidebar:
 
 | Provider | Key looks like | Get one at |
 |---|---|---|
