@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 25
+version: 26
 ---
 
 # Welcome
@@ -209,7 +209,7 @@ To share a cloud app later, open **Manage Apps**, choose **Sharing** from the ap
 
 While the phone is offline, its apps keep working with the copy on the phone; changes upload once it's back online.
 
-**Manage Apps** on the iPhone lets you **Open** an app, see **App info…**, **Re-download all data**, and **Remove from this device** (the cloud copy and other devices keep it). Deleting an app for everyone is done on a computer.
+**Manage Apps** on the iPhone lets you **Open** an app, see **App info…** (where the owner also renames it and changes its icon), **Re-download all data**, and **Remove from this device** (the cloud copy and other devices keep it). Deleting an app for everyone is done on a computer.
 
 **View only.** When an app is shared with you as **Read-Only** (in iCloud Drive, *View only*), the iPhone shows **View only** under the app's name and leaves out **+**, **Edit**, **Delete** and the message box: you can read everything, not change it. If a change was made on the iPhone anyway, the next sync says it wasn't saved; **App info → Re-download all data** puts the app back as it really is.
 
@@ -683,7 +683,7 @@ You'll need: a cloud storage account (Dropbox, OneDrive or iCloud Drive); a comp
 
 1. Click **Messages**, then **+ New**.
 2. Type the **Message** in plain words, for example *Lisa is bringing flowers on Sunday*.
-3. Click **Emoji** and pick one from the picker (the same one you use for an app's icon); **×** clears it. On an iPhone or iPad, type one with the 😀 key on the keyboard. You can leave it empty.
+3. Click (on an iPhone or iPad, tap) **Emoji** and pick one from the picker, the same one you use for an app's icon; **Clear** beside it removes it. You can leave it empty.
 4. **On the board** is already on **Show**.
 5. **Post at** is already now (in the Schema Editor, a date or date & time field can be set to **Default: now**). Set it later to write a message ahead of time; it appears then.
 6. Click **Save**, then open the **Message Board** report.
@@ -810,7 +810,7 @@ Select a table on the left. It has three tabs: **Fields**, **Record form** and *
 |---|---|
 | **Text** | A short line of text |
 | **Long Text** | Paragraphs |
-| **Emoji** | One emoji, picked from the same picker as an app's icon (on an iPhone or iPad, typed with the emoji keyboard) |
+| **Emoji** | One emoji, picked from the same picker as an app's icon |
 | **Number** | Numbers |
 | **Date** / **Date & Time** | Dates, with a date picker |
 | **Select** | A choice from a list; type the options as *Option 1, Option 2…*. Under them, **Show as** picks a dropdown or **Radio buttons**, and **Default** the option a new record starts with |
@@ -1094,7 +1094,7 @@ Each app has a **⋮** menu. What's in it depends on your role and the storage:
 | Item | Who | What it does |
 |---|---|---|
 | **👥 Sharing** | Owner (cloud apps); Read-Write members if the owner allows it | Opens the Sharing panel |
-| **ℹ️ App info…** | Everyone | Where the app lives, its folder, tables, last sync, and which design revision this device has. The owner also renames the app and changes its icon here |
+| **ℹ️ App info…** | Everyone | When the app was created, its owner, records, where it lives, last sync, its tables and reports, and which design revision this device has. The owner also renames the app and changes its icon here (on the iPhone too) |
 | **↺ Re-download all data** | Everyone (cloud apps) | Fetches the app's data again and merges it in |
 | **✏️ Schema Editor** | Owner | Design the app |
 | **➡ Import Data from CSVs** / **⬅ Export Data to CSVs** | Owner | Add rows from CSV files; write the data to CSV files |
@@ -1420,7 +1420,7 @@ If the second fails, delete `backend\node_modules` and run `build.ps1` again.
 
 **Sync Dashboard.** The first place to look: each app's status, **Last checked**, the problem under it in red (point at it for details), and the **Sync Log** and **Notifications**.
 
-**App info.** **Manage Apps** → **⋮** → **ℹ️ App info…**: where the app lives, its folder, its tables, its last sync, and which design revision this device has against the cloud's. For the owner, the app's name and icon are at the top: change the name or click the icon, then **Save**.
+**App info.** **Manage Apps** → **⋮** → **ℹ️ App info…**, on a computer or the iPhone. For the owner, the app's icon and name are at the top: click (tap) the icon to pick another, or change the name, then **Save**. Below that, in sections: **About** (what the app is for, when it was created, its owner, how many records it has and when one last changed, and when it was added to this device: useful to tell two apps with the same name apart), **Storage & sharing** (where it lives, your access or whether it's shared, last sync), **Design** (its tables and reports, and which design revision this device has against the cloud's) and **Technical**, closed until you open it (its folder and app id).
 
 **SQL Viewer.** Read-only queries on the local database. Useful ones:
 
