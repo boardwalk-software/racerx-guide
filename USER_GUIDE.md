@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 26
+version: 27
 ---
 
 # Welcome
@@ -72,7 +72,7 @@ Every app on your devices has a local copy in a small database on each device. E
 3. Other devices that use the app check the storage on a schedule, download new files and add them to their own copies.
 4. Their screens refresh on their own.
 
-**How often apps check for changes.** By default an app checks every 5 minutes while *RacerX* is in front (every 10 minutes for OneDrive), and also when you come back to *RacerX* from a different application on your device. While *RacerX* is in the background it doesn't check, unless the app's owner turned that on. Owners can change both in the Schema Editor (**⚙️ Settings → Check for changes**). You can force *RacerX* to instantly check the cloud storage for changes via the **Sync** button in the Sync Dashboard.
+**How often apps check for changes.** By default an app checks every 5 minutes while *RacerX* is in front (every 10 minutes for OneDrive), and also when you come back to *RacerX* from a different application on your device. While *RacerX* is in the background it doesn't check, unless the app's owner turned that on. Owners can change both in **Manage Apps** → the app's **⋮** → **🔄 Sync settings…**. You can force *RacerX* to instantly check the cloud storage for changes via the **Sync** button in the Sync Dashboard.
 
 **If several people edit the same record at about the same time**, the last save wins: the record as it was in that save replaces the others, and the earlier edits are lost without a warning. "At about the same time" means before their devices have picked up each other's change, which usually means within the few minutes between checks, and longer if someone is offline. Edits to different records never conflict.
 
@@ -787,7 +787,7 @@ The Schema Editor is where an app's owner designs it. Open it from **Manage Apps
 - **Tables**, with **+ Add Table**.
 - **Views**, with **+ Add View**.
 - **Reports**, with **+ Add Report**.
-- **⚙️ Settings**, **📐 Data Model** and **🕘 Revision**.
+- **📐 Data Model** and **🕘 Revision**.
 
 Drag items to reorder them; the order is the order of the app's left panel. Double-click a name to rename it.
 
@@ -876,12 +876,9 @@ The easiest way to get one is **Copy SQL**, in a list (it copies the list as you
 
 **Hidden reports.** A report can be hidden from the app and kept only in the Schema Editor, marked so on the left; the examples' *How this app is built* reports work this way.
 
-## Settings, Data Model and Revision
+## Data Model and Revision
 
-**⚙️ Settings:**
-
-- **Description**.
-- **Check for changes**: how often the app checks its storage. **While in front: every … seconds** (blank is the default: 5 minutes on Dropbox, 10 on OneDrive; 0 means only when the app opens) and **While in the background: every … seconds** (blank or 0 is off, the default). These apply to every device that uses the app.
+(How often an app checks for changes is set in **Manage Apps** → **⋮** → **🔄 Sync settings…**; see *Manage Apps*.)
 
 **📐 Data Model** draws the app's tables and the links between them as a diagram. Zoom with **+** and **−**, and **Reset zoom**. You can download it as a PDF. Unsaved changes aren't in the diagram until you save.
 
@@ -1094,6 +1091,7 @@ Each app has a **⋮** menu. What's in it depends on your role and the storage:
 | Item | Who | What it does |
 |---|---|---|
 | **👥 Sharing** | Owner (cloud apps); Read-Write members if the owner allows it | Opens the Sharing panel |
+| **🔄 Sync settings…** | Owner, cloud apps | The app's description, and **Check for changes**: **While in front: every … seconds** (blank is the default: 5 minutes on Dropbox, 10 on OneDrive; 0 means only when the app opens) and **While in the background: every … seconds** (blank or 0 is off, the default). These apply to every device that uses the app. **Save** is gray until you change something |
 | **ℹ️ App info…** | Everyone | When the app was created, its owner, records, where it lives, last sync, its tables and reports, and which design revision this device has. The owner also renames the app and changes its icon here (on the iPhone too) |
 | **↺ Re-download all data** | Everyone (cloud apps) | Fetches the app's data again and merges it in |
 | **✏️ Schema Editor** | Owner | Design the app |
