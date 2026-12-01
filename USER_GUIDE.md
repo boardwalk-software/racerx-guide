@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 28
+version: 29
 ---
 
 # Welcome
@@ -451,7 +451,7 @@ You'll need: two people (or two of your own accounts on two computers), and a cl
 
 **iCloud Drive (on a Mac):**
 
-1. In **Manage Apps**, click Shared CRM's **⋮** and choose **📨 Invite Users…**. The Mac's own sharing menu opens.
+1. In **Manage Apps**, click Shared CRM's **⋮** and choose **👥 Invite Users…**. The Mac's own sharing menu opens.
 2. Leave **Share a Link**; choose whether **People you choose can edit** or only view.
 3. Choose **Messages** or **Mail** (or someone shown) and send it to their Apple account.
 
@@ -1090,7 +1090,7 @@ Each app has a **⋮** menu. What's in it depends on your role and the storage:
 
 | Item | Who | What it does |
 |---|---|---|
-| **📨 Invite Users…** / **👥 Manage User Access…** | Owner, iCloud apps on a Mac (Manage once it's shared) | The Mac's own iCloud sharing: invite people; see who has it and change or remove their access |
+| **👥 Invite Users…** / **🔐 Manage User Access…** | Owner, iCloud apps on a Mac (Manage once it's shared) | The Mac's own iCloud sharing: invite people; see who has it and change or remove their access |
 | **👥 Invite & Manage Users…** | Owner (Dropbox, OneDrive, network share; iCloud on Windows); Read-Write members if the owner allows it (Dropbox, OneDrive) | Opens the Sharing panel |
 | **🔄 Sync settings…** | Owner, cloud apps | The app's description, and **Check for changes**: **While in front: every … seconds** (blank is the default: 5 minutes on Dropbox, 10 on OneDrive; 0 means only when the app opens) and **While in the background: every … seconds** (blank or 0 is off, the default). These apply to every device that uses the app. **Save** is gray until you change something |
 | **ℹ️ App info…** | Everyone | When the app was created, its owner, records, where it lives, last sync, its tables and reports, and which design revision this device has. The owner also renames the app and changes its icon here (on the iPhone too) |
@@ -1116,7 +1116,7 @@ Invited people show as **Pending** until they accept. Change someone's access wi
 
 **Allow read-write members to share, import, and export**, at the bottom, lets Read-Write members invite people and import and export data. Edit and delete remain owner-only.
 
-**iCloud Drive:** on a Mac, the app's **⋮** has **📨 Invite Users…**: the Mac's own sharing menu. Leave **Share a Link**, choose whether **People you choose can edit** or only view, and send it with **Messages** or **Mail**. Once it's shared, **👥 Manage User Access…** opens iCloud's sharing window: everyone who has it, where you change anyone to view only or can edit, add people, or stop sharing. iCloud doesn't tell apps who has a folder, so *RacerX* shows no member list for iCloud apps. On an iPhone or iPad: **Manage Apps** → the app → **Share…**. iCloud for Windows can't start sharing. They join with **Add App** → **Join someone else's app** → **iCloud Drive**.
+**iCloud Drive:** on a Mac, the app's **⋮** has **👥 Invite Users…**: the Mac's own sharing menu. Leave **Share a Link**, choose whether **People you choose can edit** or only view, and send it with **Messages** or **Mail**. Once it's shared, **🔐 Manage User Access…** opens iCloud's sharing window: everyone who has it, where you change anyone to view only or can edit, add people, or stop sharing. iCloud doesn't tell apps who has a folder, so *RacerX* shows no member list for iCloud apps. On an iPhone or iPad: **Manage Apps** → the app → **Share…**. iCloud for Windows can't start sharing. They join with **Add App** → **Join someone else's app** → **iCloud Drive**.
 
 **Network File Share:** give the person's account access to the shared folder on the server (on a Mac, System Settings → General → Sharing → File Sharing; on Windows, the folder's Properties → Sharing → Advanced Sharing → Permissions). They join with **Add App** → **Join someone else's app** → **Network File Share**. If someone else manages the share (at work, often IT), ask them to give the person access. Phones and tablets can't open network-share apps.
 
