@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 27
+version: 28
 ---
 
 # Welcome
@@ -187,7 +187,7 @@ When you create an app you choose its storage. You can't move an app to differen
 | **iCloud Drive** | You and the people you share with use Macs and iPhones. Create iCloud apps on a Mac, iPhone or iPad. Windows can use iCloud apps made elsewhere but can't create them or do owner tasks; Linux can't use iCloud Drive. |
 | **Network File Share** | The app should live on a NAS or a shared server folder. You choose the folder. Only Mac, Windows and Linux computers can open these apps: phones and tablets can't. |
 
-To share a cloud app later, open **Manage Apps**, choose **Sharing** from the app's **⋮** menu, and follow the steps there.
+To share a cloud app later, open **Manage Apps** and choose **Invite & Manage Users** from the app's **⋮** menu (for an iCloud app on a Mac, **Invite Users**).
 
 ## Using *RacerX* on your iPhone
 
@@ -440,20 +440,20 @@ You'll need: two people (or two of your own accounts on two computers), and a cl
 
 ### Part 2 (owner): Invite the other person
 
-1. In **Manage Apps**, click Shared CRM's **⋮** and choose **👥 Sharing**. The **Sharing** panel opens beside the list.
-
 **Dropbox or OneDrive:**
 
+1. In **Manage Apps**, click Shared CRM's **⋮** and choose **👥 Invite & Manage Users…**. The **Sharing** panel opens beside the list.
 2. Under **Invite by email**, type the other person's email (the one their Dropbox or Microsoft account uses).
 3. Choose their access: **Read-Write** or **Read-Only**.
 4. Click **Invite**.
    - **Dropbox** sends them an invitation email.
    - **OneDrive** also gives you a share link, with **✉ Email** and **Copy** buttons. Send them the link: they'll paste it to join.
 
-**iCloud Drive:** iCloud apps are shared from Finder or the Files app, not from inside *RacerX*. The Sharing panel shows the app's folder:
+**iCloud Drive (on a Mac):**
 
-2. On a Mac, click **📂 Show in Finder**, then right-click the selected folder → **Share…**.
-3. Leave **Share a Link** and **People you choose can edit** as they are, choose **Messages** or **Mail**, and send it to their Apple account.
+1. In **Manage Apps**, click Shared CRM's **⋮** and choose **📨 Invite Users…**. The Mac's own sharing menu opens.
+2. Leave **Share a Link**; choose whether **People you choose can edit** or only view.
+3. Choose **Messages** or **Mail** (or someone shown) and send it to their Apple account.
 
 **Check your result:** for Dropbox and OneDrive, the person appears in the member list, marked **Pending** until they accept.
 
@@ -694,7 +694,7 @@ You'll need: a cloud storage account (Dropbox, OneDrive or iCloud Drive); a comp
 
 Share the app with the tablet's own account as **Read-Only**, the same way as in **Tutorial 4** (for iCloud Drive, choose **View only** when you share the folder). Then, on the tablet, join it: **Add App** → **Join someone else's app**.
 
-Read-Only means nothing on the tablet can change or delete a message, whoever picks it up. To shut the tablet out, remove its account from the app's **Sharing**.
+Read-Only means nothing on the tablet can change or delete a message, whoever picks it up. To shut the tablet out, remove its account: **⋮** → **Manage User Access…** (iCloud) or **Invite & Manage Users…** (Dropbox, OneDrive).
 
 ### Part 4: Full window, and keep it on
 
@@ -1090,7 +1090,8 @@ Each app has a **⋮** menu. What's in it depends on your role and the storage:
 
 | Item | Who | What it does |
 |---|---|---|
-| **👥 Sharing** | Owner (cloud apps); Read-Write members if the owner allows it | Opens the Sharing panel |
+| **📨 Invite Users…** / **👥 Manage User Access…** | Owner, iCloud apps on a Mac (Manage once it's shared) | The Mac's own iCloud sharing: invite people; see who has it and change or remove their access |
+| **👥 Invite & Manage Users…** | Owner (Dropbox, OneDrive, network share; iCloud on Windows); Read-Write members if the owner allows it (Dropbox, OneDrive) | Opens the Sharing panel |
 | **🔄 Sync settings…** | Owner, cloud apps | The app's description, and **Check for changes**: **While in front: every … seconds** (blank is the default: 5 minutes on Dropbox, 10 on OneDrive; 0 means only when the app opens) and **While in the background: every … seconds** (blank or 0 is off, the default). These apply to every device that uses the app. **Save** is gray until you change something |
 | **ℹ️ App info…** | Everyone | When the app was created, its owner, records, where it lives, last sync, its tables and reports, and which design revision this device has. The owner also renames the app and changes its icon here (on the iPhone too) |
 | **↺ Re-download all data** | Everyone (cloud apps) | Fetches the app's data again and merges it in |
@@ -1104,7 +1105,7 @@ Each app has a **⋮** menu. What's in it depends on your role and the storage:
 
 ## Sharing an app
 
-Only cloud apps can be shared: Dropbox, OneDrive, iCloud Drive or a network share. Open **Manage Apps** → the app's **⋮** → **👥 Sharing**. The Sharing panel opens beside the list (drag its edge to resize it) and lists the members, with a search box when there are many.
+Only cloud apps can be shared: Dropbox, OneDrive, iCloud Drive or a network share. Open **Manage Apps** → the app's **⋮** → **👥 Invite & Manage Users…** (iCloud on a Mac: see below). The Sharing panel opens beside the list (drag its edge to resize it) and lists the members, with a search box when there are many.
 
 **Dropbox and OneDrive:** under **Invite by email**, type the person's email, choose **Read-Write** or **Read-Only**, and click **Invite**.
 
@@ -1115,9 +1116,9 @@ Invited people show as **Pending** until they accept. Change someone's access wi
 
 **Allow read-write members to share, import, and export**, at the bottom, lets Read-Write members invite people and import and export data. Edit and delete remain owner-only.
 
-**iCloud Drive:** iCloud apps are shared using Finder or the Files app's own Share feature, not from inside *RacerX*. The panel shows the app's folder. On a Mac, click **📂 Show in Finder**, right-click the selected folder → **Share…**, leave **Share a Link** and **People you choose can edit** as they are, and send it with **Messages** or **Mail**. On an iPhone or iPad, in the Files app, touch and hold the folder → **Share**. They join with **Add App** → **Join someone else's app** → **iCloud Drive**.
+**iCloud Drive:** on a Mac, the app's **⋮** has **📨 Invite Users…**: the Mac's own sharing menu. Leave **Share a Link**, choose whether **People you choose can edit** or only view, and send it with **Messages** or **Mail**. Once it's shared, **👥 Manage User Access…** opens iCloud's sharing window: everyone who has it, where you change anyone to view only or can edit, add people, or stop sharing. iCloud doesn't tell apps who has a folder, so *RacerX* shows no member list for iCloud apps. On an iPhone or iPad: **Manage Apps** → the app → **Share…**. iCloud for Windows can't start sharing. They join with **Add App** → **Join someone else's app** → **iCloud Drive**.
 
-**Network File Share:** give the person's account access to the shared folder on the server (on a Mac, System Settings → General → Sharing → File Sharing; on Windows, the folder's Properties → Sharing → Advanced Sharing → Permissions). They join with **Add App** → **Join someone else's app** → **Network File Share**. Phones and tablets can't open network-share apps.
+**Network File Share:** give the person's account access to the shared folder on the server (on a Mac, System Settings → General → Sharing → File Sharing; on Windows, the folder's Properties → Sharing → Advanced Sharing → Permissions). They join with **Add App** → **Join someone else's app** → **Network File Share**. If someone else manages the share (at work, often IT), ask them to give the person access. Phones and tablets can't open network-share apps.
 
 ## Who can do what
 
