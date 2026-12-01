@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 29
+version: 30
 ---
 
 # Welcome
@@ -1116,7 +1116,7 @@ Invited people show as **Pending** until they accept. Change someone's access wi
 
 **Allow read-write members to share, import, and export**, at the bottom, lets Read-Write members invite people and import and export data. Edit and delete remain owner-only.
 
-**iCloud Drive:** on a Mac, the app's **⋮** has **👥 Invite Users…**: the Mac's own sharing menu. Leave **Share a Link**, choose whether **People you choose can edit** or only view, and send it with **Messages** or **Mail**. Once it's shared, **🔐 Manage User Access…** opens iCloud's sharing window: everyone who has it, where you change anyone to view only or can edit, add people, or stop sharing. iCloud doesn't tell apps who has a folder, so *RacerX* shows no member list for iCloud apps. On an iPhone or iPad: **Manage Apps** → the app → **Share…**. iCloud for Windows can't start sharing. They join with **Add App** → **Join someone else's app** → **iCloud Drive**.
+**iCloud Drive:** on a Mac, the app's **⋮** has **👥 Invite Users…**: the Mac's own sharing menu. Leave **Share a Link**, choose whether **People you choose can edit** or only view, and send it with **Messages** or **Mail**. Once it's shared, **🔐 Manage User Access…** opens iCloud's sharing window: everyone who has it, where you change anyone to view only or can edit, add people, or stop sharing. iCloud doesn't tell apps who has a folder, so *RacerX* shows no member list for iCloud apps. On an iPhone or iPad: **Manage Apps** → the app → **👥 Invite Users…**; once it's shared, **🔐 Manage User Access…** opens the Files app where the app's folder is: touch and hold it → **Manage Shared Folder** (iOS doesn't let apps open that window themselves). In landscape, Manage Apps also shows each app's **Sharing** and **Records**. iCloud for Windows can't start sharing. They join with **Add App** → **Join someone else's app** → **iCloud Drive**.
 
 **Network File Share:** give the person's account access to the shared folder on the server (on a Mac, System Settings → General → Sharing → File Sharing; on Windows, the folder's Properties → Sharing → Advanced Sharing → Permissions). They join with **Add App** → **Join someone else's app** → **Network File Share**. If someone else manages the share (at work, often IT), ask them to give the person access. Phones and tablets can't open network-share apps.
 
