@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 30
+version: 31
 ---
 
 # Welcome
@@ -1093,7 +1093,7 @@ Each app has a **⋮** menu. What's in it depends on your role and the storage:
 | **👥 Invite Users…** / **🔐 Manage User Access…** | Owner, iCloud apps on a Mac (Manage once it's shared) | The Mac's own iCloud sharing: invite people; see who has it and change or remove their access |
 | **👥 Invite & Manage Users…** | Owner (Dropbox, OneDrive, network share; iCloud on Windows); Read-Write members if the owner allows it (Dropbox, OneDrive) | Opens the Sharing panel |
 | **🔄 Sync settings…** | Owner, cloud apps | The app's description, and **Check for changes**: **While in front: every … seconds** (blank is the default: 5 minutes on Dropbox, 10 on OneDrive; 0 means only when the app opens) and **While in the background: every … seconds** (blank or 0 is off, the default). These apply to every device that uses the app. **Save** is gray until you change something |
-| **ℹ️ App info…** | Everyone | When the app was created, its owner, records, where it lives, last sync, its tables and reports, and which design revision this device has. The owner also renames the app and changes its icon here (on the iPhone too) |
+| **ℹ️ App info…** | Everyone | When the app was created, its owner, records, where it lives, last sync, its tables and reports, and which design revision this device has. The owner also renames the app and changes its icon here: click ✏️, then Save or Cancel (on the iPhone too) |
 | **↺ Re-download all data** | Everyone (cloud apps) | Fetches the app's data again and merges it in |
 | **✏️ Schema Editor** | Owner | Design the app |
 | **➡ Import Data from CSVs** / **⬅ Export Data to CSVs** | Owner | Add rows from CSV files; write the data to CSV files |
