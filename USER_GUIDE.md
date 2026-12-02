@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 32
+version: 33
 ---
 
 # Welcome
@@ -692,7 +692,7 @@ You'll need: a cloud storage account (Dropbox, OneDrive or iCloud Drive); a comp
 
 ### Part 3: Share the board with the tablet
 
-Share the app with the tablet's own account as **Read-Only**, the same way as in **Tutorial 4** (for iCloud Drive, choose **View only** when you share the folder). Then, on the tablet, join it: **Add App** → **Join someone else's app**.
+Share the app with the tablet's own account as **Read-Only**: in **Manage Apps**, the app's **⋮** → **👥 Invite & Manage Users…** (Dropbox, OneDrive), the same way as in **Tutorial 4**. For iCloud Drive, on a Mac choose **👥 Invite Users…** (on an iPhone, **Manage Apps** → the app → **👥 Invite Users…**), and under **People you choose can edit** change it to **can view only** before you send it. Then, on the tablet, join it: **Add App** → **Join someone else's app**.
 
 Read-Only means nothing on the tablet can change or delete a message, whoever picks it up. To shut the tablet out, remove its account: **⋮** → **Manage User Access…** (iCloud) or **Invite & Manage Users…** (Dropbox, OneDrive).
 
@@ -700,7 +700,7 @@ Read-Only means nothing on the tablet can change or delete a message, whoever pi
 
 1. On the tablet, open the app, then the **Message Board** report.
 2. Tap **⛶** (**Full window**) at the top right. The top bar, the menu and the status bar disappear and the board fills the screen.
-3. In the tablet's **Settings** → **Display & Brightness**, set **Auto-Lock** to **Never**. Keep it plugged in: a dead battery would leave a blank screen.
+3. Full window keeps the screen on: the tablet doesn't lock while the board shows, and its usual **Auto-Lock** comes back when you leave full window. Keep it plugged in: a dead battery would leave a blank screen.
 4. If the screen is too bright at night, use the iPad's own settings: **Night Shift** and **Auto-Brightness** (**Display & Brightness**), or **Screen Time** → **Downtime** to darken it overnight.
 
 To leave full window, tap anywhere on the screen, then tap **Exit full window** at the top (it goes away again after a few seconds). If the tablet restarts, *RacerX* opens the board in full window again.
