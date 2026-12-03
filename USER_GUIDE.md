@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 33
+version: 34
 ---
 
 # Welcome
@@ -813,7 +813,7 @@ Select a table on the left. It has three tabs: **Fields**, **Record form** and *
 | **Emoji** | One emoji, picked from the same picker as an app's icon |
 | **Number** | Numbers |
 | **Date** / **Date & Time** | Dates, with a date picker |
-| **Select** | A choice from a list; type the options as *Option 1, Option 2…*. Under them, **Show as** picks a dropdown or **Radio buttons**, and **Default** the option a new record starts with |
+| **Select** | A choice from a list. Each option has its own box: **+ Add option** (or Enter in a box) adds one, **×** removes one, and ⠿ drags one to a new place. An empty or repeated option is marked in red, and **Save** stays gray until it's fixed. Under them, **Show as** picks a dropdown or **Radio buttons**, and **Default** the option a new record starts with. If you remove an option that records use, they keep it, and a note says how many |
 | **Checkbox** | Yes or no |
 | **Lookup** | A link to a record in another table (or the same table) |
 | **User** | A person |
@@ -907,7 +907,7 @@ The AI Assistant changes an app's design from a plain-English description. It ne
 - Duplicate table or field ids, and ids that aren't valid (lowercase letters, digits and underscores, starting with a letter) or that are reserved words in SQL.
 - Tables with no fields.
 - Lookups to tables that don't exist, and lookups that go round in a circle.
-- **Select** fields with no options.
+- **Select** fields with no options, an empty option, or the same option twice.
 - Navigation items and view joins that point to missing tables.
 
 It also warns about blank labels, tables with only built-in fields, and views with no fields.
