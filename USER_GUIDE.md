@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 35
+version: 36
 ---
 
 # Welcome
@@ -1042,7 +1042,7 @@ One row per app, with its storage icon and a status dot (see **What the colors m
 
 - **Notifications**: messages this device has shown you (for example, an app removed by its owner), so you can read one you missed.
 - **Sync Log**: each sync and design change, newest first, with the time. Problems are red, waiting is amber.
-- **Errors**: every error on this device, for every app, including apps kept only on this device, newest first. Each shows when, which app (or **General** when it isn't about one app, or the app was deleted), what was being done, and the message. **×3** means it happened three times in a row. Click an error for the technical details. **Copy** copies the errors shown, to send to whoever helps you. Errors are kept 30 days.
+- **Errors**: every *RacerX* app error **on this device**, for every app, including apps kept only on this device, newest first. Each shows when, which app (or **General** when it isn't about one app, or the app was deleted), what was being done, and the message. **×3** means it happened three times in a row. Click an error for the technical details. **Copy** copies the errors shown, to send to whoever helps you. Errors are kept 30 days.
 
 **Choosing which apps the Sync Log shows**
 
@@ -1052,7 +1052,7 @@ Lines that don't belong to a single app always show, whichever apps you tick: si
 
 **Choosing which apps the Errors tab shows** works the same way: on the Errors tab every app has a box, and **General** has its own. To see one app's errors straight away, open **Manage Apps** → the app's **⋮** → **⚠️ Errors…**: the dashboard opens on the Errors tab with only that app ticked.
 
-**New errors turn dots red.** An error you haven't looked at yet turns its app's dot red (and says *1 new error*), and so the dot beside Support Dashboard. Looking at it on the Errors tab turns them back; new errors keep a red ● beside them until you close the dashboard. The same error happening again turns it red again.
+**New errors turn dots red.** An error you haven't looked at yet turns its app's dot red (and says *1 new error*), and so the dot beside Support Dashboard. Once you've opened the Errors tab and seen it, the dots go back to their usual color; new errors keep a red ● beside them until you close the dashboard. A problem reaching the cloud (offline) isn't an error: it shows amber and isn't listed. The same error happening again turns it red again.
 
 **Clear Sync Log** / **Clear Notifications** / **Clear Errors** empties the tab you're on, on this device only (Clear Errors: the errors shown).
 
@@ -1062,7 +1062,7 @@ Lines that don't belong to a single app always show, whichever apps you tick: si
 |---|---|---|
 | 🟢 Green | Synced, nothing waiting, no errors to look at | Every app is green |
 | 🔵 Blue | Syncing right now (computer only) | — |
-| ⚪ Gray | Paused by its owner (computer only) | — |
+| ⚪ Gray | Syncing is paused on this device (**⏸ Pause** on its row); changes wait here until you resume it (computer only) | — |
 | 🟠 Amber | Can't reach its cloud storage (for example, offline). Changes wait on this device and go out when it's back; nothing to do | Some app is amber, none red |
 | 🔴 Red | Needs you: a sync error, signed out, a change that couldn't upload, or errors you haven't looked at yet | Any app is red, or there are General errors you haven't looked at |
 
