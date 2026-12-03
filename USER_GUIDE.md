@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 34
+version: 35
 ---
 
 # Welcome
@@ -57,9 +57,9 @@ What that means for you:
 - **Sharing**: invite other people to an app as **Read-Write** or **Read-Only** members.
 - **Schema Editor**: design an app's tables, fields, views and reports, with an optional **✨ AI** assistant.
 - **SQL Viewer**: look at the data directly with SQL, or describe what you want and let an AI write the query.
-- **Sync Dashboard**: see how each app is keeping in step with its storage, and what happened recently.
+- **Support Dashboard**: see how each app is keeping in step with its storage, what happened recently, and any errors.
 
-The SQL Viewer and Sync Dashboard are tools that will help you, if you need it, to troubleshoot your app.
+The SQL Viewer and Support Dashboard are tools that will help you, if you need it, to troubleshoot your app.
 
 ## How it works
 
@@ -72,7 +72,7 @@ Every app on your devices has a local copy in a small database on each device. E
 3. Other devices that use the app check the storage on a schedule, download new files and add them to their own copies.
 4. Their screens refresh on their own.
 
-**How often apps check for changes.** By default an app checks every 5 minutes while *RacerX* is in front (every 10 minutes for OneDrive), and also when you come back to *RacerX* from a different application on your device. While *RacerX* is in the background it doesn't check, unless the app's owner turned that on. Owners can change both in **Manage Apps** → the app's **⋮** → **🔄 Sync settings…**. You can force *RacerX* to instantly check the cloud storage for changes via the **Sync** button in the Sync Dashboard.
+**How often apps check for changes.** By default an app checks every 5 minutes while *RacerX* is in front (every 10 minutes for OneDrive), and also when you come back to *RacerX* from a different application on your device. While *RacerX* is in the background it doesn't check, unless the app's owner turned that on. Owners can change both in **Manage Apps** → the app's **⋮** → **🔄 Sync settings…**. You can force *RacerX* to instantly check the cloud storage for changes via the **Sync** button in the Support Dashboard.
 
 **If several people edit the same record at about the same time**, the last save wins: the record as it was in that save replaces the others, and the earlier edits are lost without a warning. "At about the same time" means before their devices have picked up each other's change, which usually means within the few minutes between checks, and longer if someone is offline. Edits to different records never conflict.
 
@@ -121,7 +121,7 @@ On a computer, the window has a **sidebar** on the left and **tabs** across the 
 | **✏️ Manage Apps** | Every app on this device, with its menu (**⋮**) for sharing, design, import/export and deleting |
 | **🔑 AI Keys** | Your own AI provider keys, for the AI features |
 | **SQL Viewer** | Query the data with SQL |
-| **Sync Dashboard** | How each app is syncing. Its dot is green when all is well and red when something needs attention |
+| **Support Dashboard** | How each app is syncing, and every error on this device. Its dot is green when all is well, amber when waiting for the cloud, and red when something needs attention; its **ⓘ** says what each color means |
 | **📖 User Guide** | This guide |
 
 Drag the sidebar's right edge to make it wider or narrower (double-click the edge to reset it). The collapse button shrinks it to a narrow strip of icons.
@@ -193,7 +193,7 @@ To share a cloud app later, open **Manage Apps** and choose **Invite & Manage Us
 
 *RacerX* on the iPhone opens the same apps as your computer, with the same records. It's designed for looking things up and making quick changes; designing apps and sharing them are done on a computer.
 
-**The menu (☰)** lists your apps, then the tools: **Add App**, **Manage Apps**, **Sync Dashboard**, **User Guide**, and a dark/light mode switch. Tap an app to open it.
+**The menu (☰)** lists your apps, then the tools: **Add App**, **Manage Apps**, **Support Dashboard**, **User Guide**, and a dark/light mode switch. Tap an app to open it.
 
 **Adding apps on the iPhone** (**Add App**):
 
@@ -484,7 +484,7 @@ Then click **Add** next to **Shared CRM**.
 
 Try it:
 
-1. **Member:** add a contact. **Owner:** after the next check (or **Sync** in the Sync Dashboard), the contact appears.
+1. **Member:** add a contact. **Owner:** after the next check (or **Sync** in the Support Dashboard), the contact appears.
 2. **Owner:** in the Sharing panel, change the member's access to **Read-Only**.
 3. **Member:** after the next sync, **+ New** and **Edit** are gone.
 4. **Owner (Dropbox or OneDrive):** tick **Allow read-write members to share, import, and export** at the bottom of the Sharing panel to let Read-Write members do those too. Editing the design and deleting stay owner-only.
@@ -614,7 +614,7 @@ The AI is sent your tables' and columns' names and your question, not your data.
 
 Video: coming soon
 
-**Goal:** see how an app keeps in step across devices, what happens offline, and how to read the Sync Dashboard.
+**Goal:** see how an app keeps in step across devices, what happens offline, and how to read the Support Dashboard.
 
 Time: about 20 minutes
 
@@ -623,7 +623,7 @@ You'll need: a cloud app (for example **Shared CRM** from Tutorial 4, or any app
 ### Part 1: A change on one device reaches the other
 
 1. On device A, open the app and add a contact.
-2. On device B, open **Sync Dashboard** and click **Sync** on the app's row (or wait for the next automatic check).
+2. On device B, open **Support Dashboard** and click **Sync** on the app's row (or wait for the next automatic check).
 
 **Check your result:** the contact appears on device B. In the dashboard, the app's **Last checked** time is now.
 
@@ -631,14 +631,14 @@ You'll need: a cloud app (for example **Shared CRM** from Tutorial 4, or any app
 
 1. On device A, turn off Wi-Fi (or unplug the network).
 2. Add another contact. It saves at once: *RacerX* works from the copy on the device.
-3. Open the **Sync Dashboard**. The app's dot turns amber (waiting) when it next tries to sync, and the **Sync Log** says why.
+3. Open the **Support Dashboard**. The app's dot turns amber (waiting) when it next tries to sync, and the **Sync Log** says why.
 4. Turn the network back on. At the next check, or when you click **Sync**, the change uploads.
 
 **Check your result:** the contact you added offline reaches device B. Nothing was lost.
 
 **On an iPhone:** while offline, the cloud dots in the menu turn red; tap one to see why. They turn green again on their own once the phone is back online.
 
-### Part 3: Read the Sync Dashboard
+### Part 3: Read the Support Dashboard
 
 1. Each row is an app, with its storage icon and a dot: green fine, amber waiting, red a problem. **Last checked**, **Next run** and **Interval FG/BG** show its schedule.
 2. Below, the **Notifications** tab lists messages *RacerX* has shown you; the **Sync Log** tab lists each sync and design change, newest first.
@@ -656,7 +656,7 @@ If records from another device seem to be missing:
 
 - How changes travel between devices, and how to sync right away.
 - That *RacerX* works offline and catches up later.
-- Reading the Sync Dashboard, filtering the Sync Log, and pausing an app.
+- Reading the Support Dashboard, filtering the Sync Log, and pausing an app.
 - What to do when data seems to be missing.
 
 **Beta testers:** tell us where you got stuck, what was unclear, and how long it really took.
@@ -961,8 +961,8 @@ datetime(created_at, 'unixepoch', 'localtime')
 |---|---|
 | `workspaces`, `apps` | The apps on this device and where they live |
 | `upload_queue` | Changes waiting to upload |
-| `sync_log` | The Sync Dashboard's Sync Log (times in milliseconds) |
-| `notification_log` | The Sync Dashboard's Notifications |
+| `sync_log` | The Support Dashboard's Sync Log (times in milliseconds) |
+| `notification_log` | The Support Dashboard's Notifications |
 | `sharing_log` | Sharing, invite and app-search activity |
 | `ai_conversations` | AI Assistant conversations |
 
@@ -1017,17 +1017,17 @@ FROM upload_queue
 ORDER BY created_at;
 ```
 
-# Sync Dashboard
+# Support Dashboard
 
-## Sync Dashboard overview
+## Support Dashboard overview
 
-The Sync Dashboard shows how each app on this device is keeping in step with its storage, and what has happened recently. Open it from **Sync Dashboard** in the sidebar. The dot beside it is green when everything is fine and red when something needs attention.
+The Support Dashboard shows how each app on this device is keeping in step with its storage, what has happened recently, and every error on this device. Open it from **Support Dashboard** in the sidebar (on an iPhone, in the ☰ menu). The dot beside it is the worst of every app's dot: red, then amber, then green. (It was called the Sync Dashboard before it had the error log.)
 
 The dashboard has two parts: the **apps** at the top and the **logs** below. Drag the bar between them to give either part more room; double-click the bar to put it back in the middle. This device remembers where you leave it.
 
 **The apps**
 
-One row per app, with its storage icon and a status dot (green: fine; amber: waiting, for example offline; red: a problem). The columns:
+One row per app, with its storage icon and a status dot (see **What the colors mean** below; the **ⓘ** above the apps shows the same table). The columns:
 
 | Column | What it shows |
 |---|---|
@@ -1042,6 +1042,7 @@ One row per app, with its storage icon and a status dot (green: fine; amber: wai
 
 - **Notifications**: messages this device has shown you (for example, an app removed by its owner), so you can read one you missed.
 - **Sync Log**: each sync and design change, newest first, with the time. Problems are red, waiting is amber.
+- **Errors**: every error on this device, for every app, including apps kept only on this device, newest first. Each shows when, which app (or **General** when it isn't about one app, or the app was deleted), what was being done, and the message. **×3** means it happened three times in a row. Click an error for the technical details. **Copy** copies the errors shown, to send to whoever helps you. Errors are kept 30 days.
 
 **Choosing which apps the Sync Log shows**
 
@@ -1049,7 +1050,23 @@ Tick the box beside an app to show its lines; untick it to hide them. The box in
 
 Lines that don't belong to a single app always show, whichever apps you tick: signing in or out of a storage, searching for apps, and checks that cover the whole storage. This is on purpose. When an app has a problem, these lines give the context around it: if an app couldn't download just after you were signed out, or right after a search for apps, you see both together.
 
-**Clear Sync Log** / **Clear Notifications** empties the tab you're on, on this device only.
+**Choosing which apps the Errors tab shows** works the same way: on the Errors tab every app has a box, and **General** has its own. To see one app's errors straight away, open **Manage Apps** → the app's **⋮** → **⚠️ Errors…**: the dashboard opens on the Errors tab with only that app ticked.
+
+**New errors turn dots red.** An error you haven't looked at yet turns its app's dot red (and says *1 new error*), and so the dot beside Support Dashboard. Looking at it on the Errors tab turns them back; new errors keep a red ● beside them until you close the dashboard. The same error happening again turns it red again.
+
+**Clear Sync Log** / **Clear Notifications** / **Clear Errors** empties the tab you're on, on this device only (Clear Errors: the errors shown).
+
+**What the colors mean**
+
+| Color | An app's row | The dot beside Support Dashboard |
+|---|---|---|
+| 🟢 Green | Synced, nothing waiting, no errors to look at | Every app is green |
+| 🔵 Blue | Syncing right now (computer only) | — |
+| ⚪ Gray | Paused by its owner (computer only) | — |
+| 🟠 Amber | Can't reach its cloud storage (for example, offline). Changes wait on this device and go out when it's back; nothing to do | Some app is amber, none red |
+| 🔴 Red | Needs you: a sync error, signed out, a change that couldn't upload, or errors you haven't looked at yet | Any app is red, or there are General errors you haven't looked at |
+
+An app kept only on this device has no dot (it never syncs) unless it has errors you haven't looked at.
 
 **Something not syncing?** Press **Sync** on the app's row and read its newest Sync Log lines. If records from other devices still seem to be missing, use **Re-download all data** (see the next page).
 
@@ -1061,16 +1078,16 @@ If records from other devices seem to be missing on this device, you can fetch e
 
 **When to use it:**
 
-- Records you know were added on another device don't appear here, even after **Sync** in the Sync Dashboard.
+- Records you know were added on another device don't appear here, even after **Sync** in the Support Dashboard.
 - A sync error keeps coming back and **Sync** doesn't clear it.
 
-It can take a while for a large app. Watch its progress in the Sync Dashboard's Sync Log.
+It can take a while for a large app. Watch its progress in the Support Dashboard's Sync Log.
 
 ## Working offline
 
 Everything keeps working offline: lists, records, reports and the SQL Viewer all use the copy on this device. Changes you make are saved there at once and wait to upload.
 
-- In the Sync Dashboard, apps that can't reach their storage show an amber dot (waiting), and the Sync Log says why.
+- In the Support Dashboard, apps that can't reach their storage show an amber dot (waiting), and the Sync Log says why.
 - When the connection comes back, the next check uploads what's waiting and downloads what others changed. **Sync** does it right away.
 - Nothing is lost while you're offline. If someone else changed the same record meanwhile, the most recent save wins.
 - Signing in, searching for apps and joining an app need a connection.
@@ -1133,7 +1150,7 @@ Invited people show as **Pending** until they accept. Change someone's access wi
 
 **Owner-only actions are checked with the storage itself.** *RacerX* asks Dropbox, OneDrive or iCloud who owns the app, rather than trusting a file in the app's folder that a member could change. If it can't confirm you're the owner, it doesn't let the action happen. That's why Windows can't do owner tasks on iCloud apps: Windows can't ask iCloud who owns a folder.
 
-**When an owner deletes an app,** members' devices remove it at their next check and show a notification (also kept in the Sync Dashboard's **Notifications**).
+**When an owner deletes an app,** members' devices remove it at their next check and show a notification (also kept in the Support Dashboard's **Notifications**).
 
 ## AI keys
 
@@ -1204,7 +1221,7 @@ The sync engine (`backend/src/sync/`) runs a few kinds of jobs per app, each on 
 
 **Supervisor.** A per-app supervisor checks the app's own metadata: whether the owner renamed it, redesigned it (a new schema revision) or deleted it (the folder's deletion marker), and members' details.
 
-**Timing.** Foreground interval: 5 minutes by default (10 for OneDrive), or what the owner set. Background: off by default. The engine also checks right away when *RacerX* comes to the front or the device wakes. **Sync**, **Sync All Now** and **Pause** in the Sync Dashboard drive these jobs by hand.
+**Timing.** Foreground interval: 5 minutes by default (10 for OneDrive), or what the owner set. Background: off by default. The engine also checks right away when *RacerX* comes to the front or the device wakes. **Sync**, **Sync All Now** and **Pause** in the Support Dashboard drive these jobs by hand.
 
 ## Authentication and credentials
 
@@ -1417,7 +1434,7 @@ If the second fails, delete `backend\node_modules` and run `build.ps1` again.
 
 ## Diagnostic tools
 
-**Sync Dashboard.** The first place to look: each app's status, **Last checked**, the problem under it in red (point at it for details), and the **Sync Log** and **Notifications**.
+**Support Dashboard.** The first place to look: each app's status, **Last checked**, the problem under it in red (point at it for details), and the **Sync Log** and **Notifications**.
 
 **App info.** **Manage Apps** → **⋮** → **ℹ️ App info…**, on a computer or the iPhone. For the owner, the app's icon and name are at the top: click (tap) the icon to pick another, or change the name, then **Save**. Below that, in sections: **About** (what the app is for, when it was created, its owner, how many records it has and when one last changed, and when it was added to this device: useful to tell two apps with the same name apart), **Storage & sharing** (where it lives, your access or whether it's shared, last sync), **Design** (its tables and reports, and which design revision this device has against the cloud's) and **Technical**, closed until you open it (its folder and app id).
 
@@ -1454,7 +1471,7 @@ SELECT * FROM sync_cursors;
 
 If records added or changed on one device don't appear on another:
 
-1. **Sync now.** On the receiving device, open the **Sync Dashboard** and click **Sync** on the app's row. Look at its newest **Sync Log** lines.
+1. **Sync now.** On the receiving device, open the **Support Dashboard** and click **Sync** on the app's row. Look at its newest **Sync Log** lines.
 2. **Check the sending device uploaded.** On the device where the change was made, look at its Sync Log, or run the `upload_queue` query (see **Diagnostic tools**). Rows there are waiting to upload; a `last_error` says why.
 3. **Check both are online and signed in.** An amber or red dot, or **Signed out** in Manage Apps, explains a lot.
 4. **Check the app isn't paused** (**▶ Resume** on its row means it is).
