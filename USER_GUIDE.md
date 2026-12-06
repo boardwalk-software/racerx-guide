@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 37
+version: 38
 ---
 
 # Welcome
@@ -478,7 +478,7 @@ Then click **Add** next to **Shared CRM**.
 | See records | Yes | Yes | Yes |
 | Add, edit and delete records | Yes | Yes | No |
 | Design the app (Schema Editor) | Yes | No | No |
-| Share, import and export | Yes | Only if the owner allows it | No |
+| Share, import and export | Yes | No | No |
 | Delete the app for everyone | Yes | No | No |
 | Remove it from their own sidebar | (Delete instead) | Yes: **Remove from Navigation** | Yes: **Remove from Navigation** |
 
@@ -487,7 +487,6 @@ Try it:
 1. **Member:** add a contact. **Owner:** after the next check (or **Sync** in the Support Dashboard), the contact appears.
 2. **Owner:** in the Sharing panel, change the member's access to **Read-Only**.
 3. **Member:** after the next sync, **+ New** and **Edit** are gone.
-4. **Owner (Dropbox or OneDrive):** tick **Allow read-write members to share, import, and export** at the bottom of the Sharing panel to let Read-Write members do those too. Editing the design and deleting stay owner-only.
 
 To remove a member, click the trash icon on their row in the Sharing panel and confirm with **Yes**.
 
@@ -774,7 +773,7 @@ Owners write reports in the Schema Editor (see **Designing reports**). **Tutoria
 - Imported rows are **added**; existing records aren't changed.
 - The import reaches other devices through sync like any other change.
 
-Export first to get files in the right shape. These menu items are for the owner, and for Read-Write members when the owner allows it. **Tutorial 3** walks through both.
+Export first to get files in the right shape. These menu items are for the owner. **Tutorial 3** walks through both.
 
 # Designing Apps
 
@@ -1108,7 +1107,7 @@ Each app has a **⋮** menu. What's in it depends on your role and the storage:
 | Item | Who | What it does |
 |---|---|---|
 | **👥 Invite Users…** / **🔐 Manage User Access…** | Owner, iCloud apps on a Mac (Manage once it's shared) | The Mac's own iCloud sharing: invite people; see who has it and change or remove their access |
-| **👥 Invite & Manage Users…** | Owner (Dropbox, OneDrive, network share; iCloud on Windows); Read-Write members if the owner allows it (Dropbox, OneDrive) | Opens the Sharing panel |
+| **👥 Invite & Manage Users…** | Owner (Dropbox, OneDrive, network share; iCloud on Windows) | Opens the Sharing panel |
 | **🔄 Sync settings…** | Owner, cloud apps | The app's description, and **Check for changes**: **While in front: every … seconds** (blank is the default: 5 minutes on Dropbox, 10 on OneDrive; 0 means only when the app opens) and **While in the background: every … seconds** (blank or 0 is off, the default). These apply to every device that uses the app. **Save** is gray until you change something |
 | **ℹ️ App info…** | Everyone | When the app was created, its owner, records, where it lives, last sync, its tables and reports, and which design revision this device has. The owner also renames the app and changes its icon here: click **✏️ Edit name & icon**, then Save or Cancel (on the iPhone too) |
 | **↺ Re-download all data** | Everyone (cloud apps) | Fetches the app's data again and merges it in |
@@ -1131,8 +1130,6 @@ Only cloud apps can be shared: Dropbox, OneDrive, iCloud Drive or a network shar
 
 Invited people show as **Pending** until they accept. Change someone's access with the menu on their row; remove them with the trash icon (**Remove?** → **Yes**).
 
-**Allow read-write members to share, import, and export**, at the bottom, lets Read-Write members invite people and import and export data. Edit and delete remain owner-only.
-
 **iCloud Drive:** on a Mac, the app's **⋮** has **👥 Invite Users…**: the Mac's own sharing menu. Leave **Share a Link**, choose whether **People you choose can edit** or only view, and send it with **Messages** or **Mail**. Once it's shared, **🔐 Manage User Access…** opens iCloud's sharing window: everyone who has it, where you change anyone to view only or can edit, add people, or stop sharing. iCloud doesn't tell apps who has a folder, so *RacerX* shows no member list for iCloud apps. On an iPhone or iPad: **Manage Apps** → the app → **👥 Invite Users…**; once it's shared, **🔐 Manage User Access…** opens the Files app where the app's folder is: touch and hold it → **Manage Shared Folder** (iOS doesn't let apps open that window themselves). In landscape, Manage Apps also shows each app's **Sharing** and **Records**. iCloud for Windows can't start sharing. They join with **Add App** → **Join someone else's app** → **iCloud Drive**.
 
 **Network File Share:** give the person's account access to the shared folder on the server (on a Mac, System Settings → General → Sharing → File Sharing; on Windows, the folder's Properties → Sharing → Advanced Sharing → Permissions). They join with **Add App** → **Join someone else's app** → **Network File Share**. If someone else manages the share (at work, often IT), ask them to give the person access. Phones and tablets can't open network-share apps.
@@ -1144,7 +1141,7 @@ Invited people show as **Pending** until they accept. Change someone's access wi
 | See records and reports | Yes | Yes | Yes |
 | Add, edit and delete records | Yes | Yes | No |
 | Design the app, rename it, change its icon | Yes | No | No |
-| Share, import, export | Yes | If the owner allows it | No |
+| Share, import, export | Yes | No | No |
 | Publish Baseline, Delete App | Yes | No | No |
 | Re-download, App info, Remove from Navigation | Yes (Delete instead of Remove) | Yes | Yes |
 
