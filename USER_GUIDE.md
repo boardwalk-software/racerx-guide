@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 38
+version: 39
 ---
 
 # Welcome
@@ -25,7 +25,7 @@ This user guide covers the *Beta-1* release, which is known to contain both defe
 
 In *Beta-1*:
 
-- The mobile app runs on iPhone. It also runs on iPad, with the iPhone's layout (used by the message board in **Tutorial 8**). Android comes later.
+- The mobile app runs on iPhone. It also runs on iPad, with the iPhone's layout (used by the message board in **Tutorial 9**). Android comes later.
 - Some parts of this guide describe *RacerX* as it's meant to work, and you may find a step that doesn't match what you see. That's one of the things the beta is for.
 - Keep your own copy of any data you can't afford to lose.
 
@@ -639,10 +639,7 @@ You'll need: a cloud app (for example **Shared CRM** from Tutorial 4, or any app
 
 ### Part 3: Read the Support Dashboard
 
-1. Each row is an app, with its storage icon and a dot: green fine, amber waiting, red a problem. **Last checked**, **Next run** and **Interval FG/BG** show its schedule.
-2. Below, the **Notifications** tab lists messages *RacerX* has shown you; the **Sync Log** tab lists each sync and design change, newest first.
-3. Untick every app except one, using the boxes beside them. The Sync Log shows only that app's lines, plus lines that aren't about one app (signing in, searching for apps), which always show for context.
-4. Click **⏸ Pause** on an app's row. It stops checking on this device until you click **▶ Resume**; your changes wait on the device.
+The Support Dashboard shows each app's status and what happened while you were offline: the amber dot, the Sync Log's lines about waiting, and the upload when you came back. **Tutorial 8** walks through the whole dashboard.
 
 ### Part 4: When something looks wrong
 
@@ -655,12 +652,94 @@ If records from another device seem to be missing:
 
 - How changes travel between devices, and how to sync right away.
 - That *RacerX* works offline and catches up later.
-- Reading the Support Dashboard, filtering the Sync Log, and pausing an app.
+- Where the Support Dashboard shows what happened while you were offline (more in Tutorial 8).
 - What to do when data seems to be missing.
 
 **Beta testers:** tell us where you got stuck, what was unclear, and how long it really took.
 
-## Tutorial 8: A message board on a tablet
+## Tutorial 8: Watch your devices keep in step (the Support Dashboard)
+
+Video: coming soon
+
+**Goal:** change an app on one device, watch the change reach another, and use the Support Dashboard to see what happened and to spot problems. This is how *RacerX* works without a server: each device keeps its own copy and they meet in your storage. The Support Dashboard is where you can watch it happen.
+
+Time: about 20 minutes
+
+You'll need: two computers (Mac, Windows or Linux). We'll call them **device A** and **device B**. Part 1 is different for each kind of storage; from Part 2 on, it's the same for all of them.
+
+### Part 1: Put one app on both devices
+
+On device A:
+
+1. Click **＋ Add App** → **Create a new app**.
+2. **Start from:** **Blank app**. **Name:** `Practice`.
+3. **Storage:** choose the cloud storage you want to try: **Dropbox**, **OneDrive**, **iCloud Drive** or **Network File Share**. Not **Local (offline)**: a local app stays on device A and can never reach device B.
+4. Click **Deploy**.
+
+Then follow the steps for the storage you chose.
+
+**Dropbox or OneDrive**
+
+1. Make sure both devices are signed in to the **same** account of that storage. The icons at the bottom of the sidebar show what's signed in; point at one to see the account.
+2. On device B: **＋ Add App** → **Add my apps from my other devices** → tick **Dropbox** or **OneDrive** → **Search**.
+3. Read the line under the results, for example *"Searched OneDrive as you@example.com."* That's the account device B looked in. If **Practice** isn't listed and the address isn't the one device A uses, click the storage's icon at the bottom of the sidebar, sign out, sign in to the right account and search again.
+4. Click **Add** beside **Practice**.
+
+**iCloud Drive**
+
+1. Create the app on a **Mac** (Windows can use iCloud apps but not create them; Linux can't use iCloud Drive).
+2. Both devices must be signed in to the **same Apple Account** with iCloud Drive turned on: on a Mac in System Settings; on Windows with iCloud for Windows. *RacerX* doesn't sign in to iCloud itself, so there's no "Searched as" line: the account is the device's own.
+3. Give iCloud Drive a minute: it copies the app's folder to device B on its own schedule.
+4. On device B: **＋ Add App** → **Add my apps from my other devices** → tick **iCloud Drive** → **Search** (Windows may ask you to choose your iCloud Drive folder) → **Add**.
+
+**Network File Share**
+
+1. Both computers must be connected to the same network share (a NAS or a shared server folder). When you created the app on device A, you chose a folder on it.
+2. On device B: **＋ Add App** → **Add my apps from my other devices** → tick **Network File Share** → **Search**, and choose the **racerx** folder on the share → **Add**.
+
+**Check your result:** **Practice** is in device B's sidebar, with the same name and icon as on device A.
+
+### Part 2: A new name and icon
+
+1. On device A: **Manage Apps** → **Practice**'s **⋮** → **App info…** → **Edit name & icon**. Rename it `Practice 2`, pick a new icon, and click **Save**.
+2. On device B: open the **Support Dashboard** and click **Sync** on the app's row.
+
+**Check your result:** device B shows **Practice 2** with the new icon.
+
+Device B also checks on its own; **Sync** just does it now:
+
+| Storage | Device B notices a new name or icon |
+|---|---|
+| Dropbox, OneDrive | When *RacerX* starts, each time you come back to it from another window, and on **Sync** |
+| iCloud Drive, Network File Share | At the app's next sync (every 5 minutes unless the app says otherwise), and on **Sync**. iCloud Drive adds its own delay while it copies the file |
+
+### Part 3: A design change
+
+1. On device A: open **Practice 2** → **Schema Editor**. Add a table with a text field called `Notes`, then **Save**.
+2. On device A: **Support Dashboard** → **Sync Log**. The newest line says *"Design saved to …"* with the storage's name and *revision 2*. (iCloud Drive adds *"macOS uploads it"*: *RacerX* has written the file and macOS sends it.)
+3. On device B: **Support Dashboard** → **Sync All Now**, then open the app.
+
+**Check your result:** the new table and its **Notes** field are on device B, and device B's Sync Log says *"Design updated from the cloud — revision 2"*. On either device, **Manage Apps** → **⋮** → **App info…** shows the same revision **On this device** and **In the cloud**: that's how to confirm a design has arrived.
+
+Each save of a design gets the next revision number, and a device only takes a design with a higher number than its own. So a device that saved a change while offline never loses it to an older copy.
+
+### Part 4: Read the dashboard
+
+1. Click **ⓘ** above the apps. Green: up to date. Amber: can't reach the storage right now; changes wait safely on this device. Red: something needs you. Gray: paused on this device. Blue: syncing right now.
+2. Untick every app but **Practice 2**. The **Sync Log** now shows only its lines, plus the lines that aren't about any one app (signing in, searching for apps), which always show for context.
+3. Open the **Errors** tab. Every error on this device is here, newest first. An error you haven't looked at turns its app's dot red until you've seen it. To see just one app's errors, use **Manage Apps** → its **⋮** → **⚠️ Errors…**.
+
+### What you learned
+
+- Each device keeps its own copy of an app; names, icons, designs and records travel between them through your storage.
+- When each device checks for changes, and how to make it check now.
+- How to confirm a design has arrived, using its revision.
+- What the colors mean, and how to read the Sync Log and the Errors tab.
+- How to tell which account a search looked in, and how to switch.
+
+**Beta testers:** tell us where you got stuck, what was unclear, and how long it really took.
+
+## Tutorial 9: A message board on a tablet
 
 Video: coming soon
 
@@ -756,7 +835,7 @@ A record can also show related records: a company, for example, lists its contac
 
 A report is a page in an app: text (headings, lists, bold and so on) mixed with **report blocks** that run a query and show the results as a table. Reports are listed under **Reports** in the app's left panel. Every report block runs each time the report is shown, and again whenever a sync brings new data and once a minute while it's open, so it always shows current data.
 
-**Full window (iPhone and iPad).** On a report, **⛶** at the top right hides the top bar, the menu and the status bar, and the report fills the screen. Tap anywhere to show **Exit full window**. The device remembers it, so after a restart the report opens in full window again. **Tutorial 8** uses this for a message board on a tablet.
+**Full window (iPhone and iPad).** On a report, **⛶** at the top right hides the top bar, the menu and the status bar, and the report fills the screen. Tap anywhere to show **Exit full window**. The device remembers it, so after a restart the report opens in full window again. **Tutorial 9** uses this for a message board on a tablet.
 
 Owners write reports in the Schema Editor (see **Designing reports**). **Tutorial 5** builds one step by step.
 
@@ -869,7 +948,7 @@ ORDER BY t."name"
 
 The easiest way to get one is **Copy SQL**, in a list (it copies the list as you see it, sorted and filtered) or in the SQL Viewer. Paste it into the source.
 
-**Lists instead of tables.** Write **report list** on the opening line (three backticks, then *report list*) and each row shows as one line of large text, with no table around it. If the first column holds only an emoji, it's drawn larger still, and a row without one keeps a blank space so its text lines up. A list with no rows shows nothing at all. The Message Board example (**Tutorial 8**) is built this way.
+**Lists instead of tables.** Write **report list** on the opening line (three backticks, then *report list*) and each row shows as one line of large text, with no table around it. If the first column holds only an emoji, it's drawn larger still, and a row without one keeps a blank space so its text lines up. A list with no rows shows nothing at all. The Message Board example (**Tutorial 9**) is built this way.
 
 **{me}** in a report's SQL stands for the account viewing it, for example *WHERE created_by = {me}* for "what I created".
 
@@ -1216,7 +1295,7 @@ The sync engine (`backend/src/sync/`) runs a few kinds of jobs per app, each on 
 
 **Baseline.** An owner can publish a `baseline.json` snapshot of all records (**Publish Baseline**). A new device applies the baseline first, then only the files written after it. Big imports to cloud storage are uploaded as a baseline or bulk file for the same reason.
 
-**Supervisor.** A per-app supervisor checks the app's own metadata: whether the owner renamed it, redesigned it (a new schema revision) or deleted it (the folder's deletion marker), and members' details.
+**Supervisor.** For Dropbox and OneDrive apps, a supervisor checks whether the owner renamed the app, changed its icon or deleted it (the folder's deletion marker), and members' details. iCloud Drive and network-share apps check the same things at each sync. **A new design** is noticed the same way on every storage: after each sync, the device compares the design's revision number in the cloud with its own and downloads a higher one.
 
 **Timing.** Foreground interval: 5 minutes by default (10 for OneDrive), or what the owner set. Background: off by default. The engine also checks right away when *RacerX* comes to the front or the device wakes. **Sync**, **Sync All Now** and **Pause** in the Support Dashboard drive these jobs by hand.
 
@@ -1256,7 +1335,7 @@ For Dropbox and OneDrive, everything lives under one top-level folder whose name
     apps/
       <appId>/
         schema.json                        ← the app's design, with its revision
-        _rx_app_meta.json                  ← app type, name, icon
+        _rx_app_meta.json                  ← the app's name, type and icon
         PROD/
           records/
             <tsMs>_<tableId>_<recordId>.json   ← one change
@@ -1498,7 +1577,7 @@ When **Add App** → **Add my apps from my other devices** searches your storage
 
 **"No apps found that aren't already on this device."** Everything there is already here. If you expected an app someone shared with you, use **Join someone else's app** instead; a Dropbox share must be accepted from the invitation email first.
 
-**Apps you expected are missing.** You may be signed in to a different account of that provider than the one that holds them. Check which account is signed in by pointing at the icon at the bottom of the sidebar.
+**Apps you expected are missing.** Under the results, the search says which account it looked in, for example *"Searched OneDrive as you@example.com."* If that isn't the account that holds your apps, click the storage's icon at the bottom of the sidebar, sign out, sign in to the right account and search again. (iCloud Drive uses the device's own Apple Account: check it in System Settings, or in iCloud for Windows.)
 
 **Network share or iCloud Drive: "no folder chosen."** The search needs you to choose the share's folder (or, on Windows, your iCloud Drive folder). Search again and choose it.
 
