@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 39
+version: 40
 ---
 
 # Welcome
@@ -822,7 +822,8 @@ If a list takes too long to load (for example, sorted by a column of a very larg
 Click a row to open its record in the panel on the right. Drag the panel's left edge to resize it.
 
 - **Edit** makes the fields editable. **Save** stays gray until you change something; **Cancel** puts everything back.
-- **+ New** (at the top of the list) opens a **New Record** panel. It's grayed out while another record is being edited.
+- **+ New** (at the top of the list) opens a **New Record** panel.
+- **Unsaved changes are kept safe.** While a record in the panel has changes you haven't saved, clicking a row, **+ New**, another table or report, or a linked record waits: a message says *"Save or cancel the record you're editing first."* and **Save** pulses. Closing the app's tab asks first: **Keep Editing** or **Discard and Close**. A **New Record** you haven't typed anything into is simply replaced by your next click.
 - **Delete** (at the bottom of the panel) asks **Delete this record?**; click **Yes, delete** to confirm.
 - **Lookup fields:** click the field and type part of a name; matching records are listed. Pick one.
 - Fields marked as filled in automatically (such as who created the record, and when) are read-only.
@@ -830,6 +831,8 @@ Click a row to open its record in the panel on the right. Drag the panel's left 
 If you're a **Read-Only** member, **Edit**, **+ New** and **Delete** aren't shown.
 
 A record can also show related records: a company, for example, lists its contacts and deals.
+
+**Records from other devices.** When a sync brings in records added on another device while you're looking at the list, the new rows glow yellow for a few seconds so you notice them.
 
 ## Reports
 
