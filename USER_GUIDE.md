@@ -695,7 +695,7 @@ Then follow the steps for the storage you chose.
 **Network File Share**
 
 1. Both computers must be connected to the same network share (a NAS or a shared server folder). When you created the app on device A, you chose a folder on it.
-2. On device B: **＋ Add App** → **Add my apps from my other devices** → tick **Network File Share** → **Search**, and choose the **racerx** folder on the share → **Add**.
+2. On device B: **＋ Add App** → **Add my apps from my other devices** → tick **Network File Share** → **Search**, and choose the *RacerX* folder on the share → **Add**.
 
 **Check your result:** **Practice** is in device B's sidebar, with the same name and icon as on device A.
 
