@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 40
+version: 41
 ---
 
 # Welcome
@@ -193,7 +193,11 @@ To share a cloud app later, open **Manage Apps** and choose **Invite & Manage Us
 
 *RacerX* on the iPhone opens the same apps as your computer, with the same records. It's designed for looking things up and making quick changes; designing apps and sharing them are done on a computer.
 
-**The menu (☰)** lists your apps, then the tools: **Add App**, **Manage Apps**, **Support Dashboard**, **User Guide**, and a dark/light mode switch. Tap an app to open it.
+**The menu (☰)** lists your apps, then the tools: **Add App**, **Manage Apps**, **Support Dashboard**, **User Guide**, and a dark/light mode switch. Tap an app to open it. With the phone sideways, the tools show as a row of icons so more of your apps fit.
+
+**The User Guide** opens in the iPhone's own document viewer, where you can search it or share it. Tap **✕** at the top left to go back.
+
+**The Support Dashboard** with the phone sideways shows your apps on the left and the logs on the right, with **Sync All Now** at the top.
 
 **Adding apps on the iPhone** (**Add App**):
 
