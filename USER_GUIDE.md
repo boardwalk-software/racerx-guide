@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 41
+version: 42
 ---
 
 # Welcome
@@ -126,11 +126,13 @@ On a computer, the window has a **sidebar** on the left and **tabs** across the 
 
 Drag the sidebar's right edge to make it wider or narrower (double-click the edge to reset it). The collapse button shrinks it to a narrow strip of icons.
 
-**The bottom of the sidebar** shows your storage:
+**The bottom of the sidebar** shows your storage as small buttons with their names and a dot:
 
-- **Dropbox** and **OneDrive** icons. A dimmed icon means you're signed out: click it to sign in. Point at a signed-in icon to see the account; click it to see the account details and **Sign out of …**.
-- An **iCloud Drive** icon, when you have apps in iCloud Drive.
-- A **Network File Share** icon, when you have apps on a network share. It shows whether the share is connected.
+- **Dropbox** and **OneDrive**. A green dot means you're signed in, gray that you're signed out: click it to sign in. Point at a signed-in one to see the account; click it to see the account details and **Sign out of …**.
+- **iCloud**, when you have apps in iCloud Drive.
+- **Network share**, when you have apps on a network share. Its dot turns red when a share is disconnected.
+
+**A dimmed app icon** in the sidebar means you're signed out of the cloud that app lives in. The app still opens and works, but its changes wait on this device until you sign in again. Point at it to see which cloud. On the iPhone the same app is dimmed in the menu (☰), and when you open it a line under its name says so, with a **Sign in** button.
 
 **Tabs.** Each app or tool you open gets a tab. Close one with its **×**.
 
@@ -140,13 +142,13 @@ There's no separate account to create: your Dropbox or OneDrive account is your 
 
 **To sign in to Dropbox or OneDrive:**
 
-1. Click the dimmed **Dropbox** or **OneDrive** icon at the bottom of the sidebar. (You're also offered **Sign In…** whenever you pick that storage in **Add App**.)
+1. Click **Dropbox** or **OneDrive** (gray dot) at the bottom of the sidebar. (You're also offered **Sign In…** whenever you pick that storage in **Add App**.)
 2. Your web browser opens the provider's sign-in page. Sign in and click **Allow**.
-3. Go back to *RacerX*. The icon is no longer dimmed.
+3. Go back to *RacerX*. Its dot turns green, and the apps in that cloud are no longer dimmed.
 
 Your password goes only to Dropbox or Microsoft. *RacerX* keeps the sign-in it's given in your computer's secure storage (the macOS keychain or Windows Credential Manager), so it stays signed in after a restart.
 
-**To sign out:** click the provider's icon at the bottom of the sidebar, then **Sign out of Dropbox** (or OneDrive) and **Confirm**. Your data in the cloud isn't touched.
+**To sign out:** click **Dropbox** or **OneDrive** at the bottom of the sidebar, then **Sign out of Dropbox** (or OneDrive) and **Confirm**. Your data in the cloud isn't touched.
 
 **While you're signed out**, apps you own in that storage stay on the **Owner** tab of **Manage Apps**, marked **Signed out**, and nothing about them syncs until you sign in again. Click **Signed out** to sign in.
 
@@ -684,9 +686,9 @@ Then follow the steps for the storage you chose.
 
 **Dropbox or OneDrive**
 
-1. Make sure both devices are signed in to the **same** account of that storage. The icons at the bottom of the sidebar show what's signed in; point at one to see the account.
+1. Make sure both devices are signed in to the **same** account of that storage. The storage buttons at the bottom of the sidebar show what's signed in; point at one to see the account.
 2. On device B: **＋ Add App** → **Add my apps from my other devices** → tick **Dropbox** or **OneDrive** → **Search**.
-3. Read the line under the results, for example *"Searched OneDrive as you@example.com."* That's the account device B looked in. If **Practice** isn't listed and the address isn't the one device A uses, click the storage's icon at the bottom of the sidebar, sign out, sign in to the right account and search again.
+3. Read the line under the results, for example *"Searched OneDrive as you@example.com."* That's the account device B looked in. If **Practice** isn't listed and the address isn't the one device A uses, click the storage's name at the bottom of the sidebar, sign out, sign in to the right account and search again.
 4. Click **Add** beside **Practice**.
 
 **iCloud Drive**
@@ -1112,7 +1114,7 @@ The dashboard has two parts: the **apps** at the top and the **logs** below. Dra
 
 **The apps**
 
-One row per app, with its storage icon and a status dot (see **What the colors mean** below; the **ⓘ** above the apps shows the same table). The columns:
+One row per app, with its icon and a status dot (see **What the colors mean** below; the **ⓘ** above the apps shows the same table). The columns:
 
 | Column | What it shows |
 |---|---|
@@ -1390,7 +1392,7 @@ A native module built for a different Node.js version or CPU fails at startup ("
 
 **What happens to my apps when I sign out of Dropbox or OneDrive?**
 
-They stay on this device. Apps you own there stay on the **Owner** tab of **Manage Apps**, marked **Signed out**, and their storage icon in the sidebar is dimmed. Nothing is lost, but nothing syncs either: changes you make, including owner tasks such as Sharing or Publish Baseline, can't reach the cloud until you sign in again. Click **Signed out** (or the Dropbox or OneDrive icon at the bottom of the sidebar) to sign in.
+They stay on this device. Apps you own there stay on the **Owner** tab of **Manage Apps**, marked **Signed out**, and their app icons in the sidebar are dimmed. Nothing is lost, but nothing syncs either: changes you make, including owner tasks such as Sharing or Publish Baseline, can't reach the cloud until you sign in again. Click **Signed out** (or **Dropbox** or **OneDrive** at the bottom of the sidebar) to sign in.
 
 If you sign in to a *different* Dropbox or OneDrive account, apps owned by the first account aren't yours under that account, so they move to **Shared with me**.
 
@@ -1562,7 +1564,7 @@ If records added or changed on one device don't appear on another:
 
 ## Sign-in issues
 
-**My apps show "Signed out".** You're signed out of that cloud on this device, or its sign-in expired. Click **Signed out** (or the dimmed Dropbox or OneDrive icon at the bottom of the sidebar) to sign in. Nothing is lost meanwhile; changes wait to upload. See **Frequently asked questions**.
+**My apps show "Signed out".** You're signed out of that cloud on this device, or its sign-in expired. Click **Signed out** (or **Dropbox** or **OneDrive**, with a gray dot, at the bottom of the sidebar) to sign in. Nothing is lost meanwhile; changes wait to upload. See **Frequently asked questions**.
 
 **The browser said I signed in, but *RacerX* didn't notice.** Go back to *RacerX* and wait a few seconds. If nothing changes, start the sign-in again. If it still fails, restart *RacerX* and try once more.
 
@@ -1584,7 +1586,7 @@ When **Add App** → **Add my apps from my other devices** searches your storage
 
 **"No apps found that aren't already on this device."** Everything there is already here. If you expected an app someone shared with you, use **Join someone else's app** instead; a Dropbox share must be accepted from the invitation email first.
 
-**Apps you expected are missing.** Under the results, the search says which account it looked in, for example *"Searched OneDrive as you@example.com."* If that isn't the account that holds your apps, click the storage's icon at the bottom of the sidebar, sign out, sign in to the right account and search again. (iCloud Drive uses the device's own Apple Account: check it in System Settings, or in iCloud for Windows.)
+**Apps you expected are missing.** Under the results, the search says which account it looked in, for example *"Searched OneDrive as you@example.com."* If that isn't the account that holds your apps, click the storage's name at the bottom of the sidebar, sign out, sign in to the right account and search again. (iCloud Drive uses the device's own Apple Account: check it in System Settings, or in iCloud for Windows.)
 
 **Network share or iCloud Drive: "no folder chosen."** The search needs you to choose the share's folder (or, on Windows, your iCloud Drive folder). Search again and choose it.
 
