@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 46
+version: 47
 ---
 
 # Welcome
@@ -302,7 +302,7 @@ You'll need: *RacerX* on a computer. No cloud account is needed.
 1. Click **＋ Add App** → **Create a new app**.
 2. **1. Start from**: **Blank app**. **2. Name**: **Library**. **3. Storage**: **Local (offline)**.
 3. Click **Deploy**, then **Done**.
-4. Open **Manage Apps**, find **Library** on the **Owner** tab, click its **⋮** and choose **✏️ Schema Editor**.
+4. Open **Manage Apps**, find **Library** on the **Owner** tab, click its **⋮** and choose **🏗️ Schema Editor**.
 
 **Check your result:** the Schema Editor opens in its own tab, with **Tables**, **Views** and **Reports** on the left.
 
@@ -522,7 +522,7 @@ You'll need: the **My CRM** app from Tutorial 1 (any app you own works).
 
 ### Part 2: Add a report
 
-1. Open **Manage Apps** → My CRM's **⋮** → **✏️ Schema Editor**.
+1. Open **Manage Apps** → My CRM's **⋮** → **🏗️ Schema Editor**.
 2. Under **Reports** on the left, click **+ Add Report**. Double-click its name to rename it, for example **Contact list**.
 3. The report editor has the source on one side and a live preview on the other. Type a heading and a sentence, for example:
 
@@ -583,7 +583,7 @@ You'll need: an API key from one AI provider (Claude from Anthropic, OpenAI, or 
 
 ### Part 2: Add a table with the AI Assistant
 
-1. Open My CRM's **Schema Editor** (Manage Apps → **⋮** → **✏️ Schema Editor**).
+1. Open My CRM's **Schema Editor** (Manage Apps → **⋮** → **🏗️ Schema Editor**).
 2. Click **✨ AI** in the toolbar. The **✨ AI Assistant** panel opens on the right. Choose your provider under **AI provider**.
 3. Type: *Add a Meetings table with a date, a subject, notes, and a lookup to the contact.* Press Enter.
 4. The assistant may ask a question or two. Answer, or type **go** to let it start.
@@ -867,7 +867,7 @@ Export first to get files in the right shape. These menu items are for the owner
 
 ## The Schema Editor
 
-The Schema Editor is where an app's owner designs it. Open it from **Manage Apps** → the app's **⋮** → **✏️ Schema Editor**. It opens in its own tab.
+The Schema Editor is where an app's owner designs it. Open it from **Manage Apps** → the app's **⋮** → **🏗️ Schema Editor**. It opens in its own tab.
 
 **On the left:**
 
@@ -1190,16 +1190,17 @@ On an iPhone, the cloud dots in the menu turn red while it's offline, and go bac
 - **Owner**: apps you own. Columns show **Members**, **Records**, **Size**, **Baseline** and **Changed**, as room allows.
 - **Shared with me**: apps others shared with you, with your **Access**, the **Owner** and when it last **Synced**.
 
-Each app has a **⋮** menu. What's in it depends on your role and the storage. **App info**, **Sync settings**, **Errors** and **Invite & Manage Users** open in a pane on the right of the list (it slides in; choosing another of them, or another app's, changes it in place; **×** closes it). The rest act straight away:
+Each app has a **⋮** menu. What's in it depends on your role and the storage. **App info**, **Edit name & icon**, **Sync settings**, **Errors** and **Invite & Manage Users** open in a pane on the right of the list, and the app's row is highlighted (the pane slides in; choosing another of them, or another app's, changes it in place; switching between **Owner** and **Shared with me**, or **×**, closes it). The rest act straight away:
 
 | Item | Who | What it does |
 |---|---|---|
 | **👥 Invite Users…** / **🔐 Manage User Access…** | Owner, iCloud apps on a Mac (Manage once it's shared) | The Mac's own iCloud sharing: invite people; see who has it and change or remove their access |
 | **👥 Invite & Manage Users…** | Owner (Dropbox, OneDrive, network share; iCloud on Windows) | Sharing, in the pane |
 | **🔄 Sync settings…** | Owner, cloud apps | The app's description, and **Check for changes**: **While in front: every … seconds** (blank is the default: 5 minutes on Dropbox, 10 on OneDrive; 0 means only when the app opens) and **While in the background: every … seconds** (blank or 0 is off, the default). These apply to every device that uses the app. **Save** is gray until you change something |
-| **ℹ️ App info…** | Everyone | When the app was created, its owner, records, where it lives, last sync, its tables and reports, and which design revision this device has. The app's icon and name are at the top; the owner clicks **✏️** beside them to rename it or change its icon, then **Save**. In the pane |
+| **ℹ️ App info…** | Everyone | When the app was created, its owner, records, where it lives, last sync, its tables and reports, and which design revision this device has. In the pane |
+| **✏️ Edit name & icon…** | Owner | Rename the app or pick another icon, then **Save**. Everyone it's shared with sees the change after their next sync |
 | **↺ Re-download all data** | Everyone (cloud apps) | Fetches the app's data again and merges it in |
-| **✏️ Schema Editor** | Owner | Design the app |
+| **🏗️ Schema Editor** | Owner | Design the app |
 | **➡ Import Data from CSVs** / **⬅ Export Data to CSVs** | Owner | Add rows from CSV files; write the data to CSV files |
 | **📦 Publish Baseline** | Owner (cloud apps) | Writes a snapshot of all the data, so a new device downloads one file instead of many. Worth doing after a big import |
 | **🗑️ Delete App** | Owner | Deletes the app and all its data from its storage, for everyone it's shared with. Asks you to confirm |
@@ -1521,7 +1522,7 @@ If the second fails, delete `backend\node_modules` and run `build.ps1` again.
 
 **Support Dashboard.** The first place to look: each app's status, **Last checked**, the problem under it in red (point at it for details), and the **Sync Log** and **Notifications**.
 
-**App info.** On a computer: **Manage Apps** → **⋮** → **ℹ️ App info…**. On the iPhone: **Manage Apps** → tap the app (its details are the iPhone's App info). The app's icon and name are at the top. For the owner, **Edit name & icon** changes them: click (tap) the icon to pick another, or change the name, then **Save**. Below that, in sections: **About** (what the app is for, when it was created, its owner, how many records it has and when one last changed, and when it was added to this device: useful to tell two apps with the same name apart), **Storage & sharing** (where it lives, your access or whether it's shared, last sync), **Design** (its tables and reports, and which design revision this device has against the cloud's) and **Technical** (its folder and app id), open at first; click (tap) its heading to close it.
+**App info.** On a computer: **Manage Apps** → **⋮** → **ℹ️ App info…** (to rename the app or change its icon: **⋮** → **✏️ Edit name & icon…**). On the iPhone: **Manage Apps** → tap the app (its details are the iPhone's App info); its icon and name are at the top, and the owner taps **✏️** beside them to change them. Below that, in sections: **About** (what the app is for, when it was created, its owner, how many records it has and when one last changed, and when it was added to this device: useful to tell two apps with the same name apart), **Storage & sharing** (where it lives, your access or whether it's shared, last sync), **Design** (its tables and reports, and which design revision this device has against the cloud's) and **Technical** (its folder and app id), open at first; click (tap) its heading to close it.
 
 **SQL Viewer.** Read-only queries on the local database. Useful ones:
 
