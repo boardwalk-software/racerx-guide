@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 44
+version: 45
 ---
 
 # Welcome
@@ -118,7 +118,7 @@ On a computer, the window has a **sidebar** on the left and **tabs** across the 
 | Tool | What it does |
 |---|---|
 | **＋ Add App** | Create an app, add the apps you use on your other devices, or join an app someone shared with you |
-| **✏️ Manage Apps** | Every app on this device, with its menu (**⋮**) for sharing, design, import/export and deleting |
+| **🔧 Manage Apps** | Every app on this device, with its menu (**⋮**) for sharing, design, import/export and deleting |
 | **🔑 AI Keys** | Your own AI provider keys, for the AI features |
 | **SQL Viewer** | Query the data with SQL |
 | **Support Dashboard** | How each app is syncing, and every error on this device. Its dot is green when all is well, amber when waiting for the cloud, and red when something needs attention; its **ⓘ** says what each color means |
@@ -204,7 +204,7 @@ To share a cloud app later, open **Manage Apps** and choose **Invite & Manage Us
 **Adding apps on the iPhone** (**Add App**):
 
 - **Start from an example**: a ready-made app with sample data, kept on this device or in iCloud Drive.
-- **Add my apps from my other devices**: **iCloud Drive** (the folder your Mac uses for its apps; the phone asks you to choose it the first time, then remembers it), **Dropbox** or **OneDrive**. If you're signed out of one, tapping it signs you in first. Apps it finds in Dropbox or OneDrive are added straight away (the sheet says **Added**) and download in the background, so their records are there when you open them. To take one off the phone, use **Manage Apps** → **⋮** → **Remove from this device**; searching again brings it back.
+- **Add my apps from my other devices**: **iCloud Drive** (the folder your Mac uses for its apps; the phone asks you to choose it the first time, then remembers it), **Dropbox** or **OneDrive**. If you're signed out of one, tapping it signs you in first. Apps it finds in Dropbox or OneDrive are added straight away (the sheet says **Added**) and download in the background, so their records are there when you open them. To take one off the phone, use **Manage Apps** → the app → **Remove from this device**; searching again brings it back.
 - **Join someone else's app**: **iCloud Drive** (choose the folder they shared, after accepting the invitation), **OneDrive** (paste the link they sent you) or **Dropbox** (accept the invitation email, then **Look in my Dropbox**).
 
 **The cloud dots** at the bottom of the menu show each cloud's state:
@@ -215,7 +215,7 @@ To share a cloud app later, open **Manage Apps** and choose **Invite & Manage Us
 
 While the phone is offline, its apps keep working with the copy on the phone; changes upload once it's back online.
 
-**Manage Apps** on the iPhone lets you **Open** an app, see **App info…** (where the owner also renames it and changes its icon), **Re-download all data**, and **Remove from this device** (the cloud copy and other devices keep it). Deleting an app for everyone is done on a computer.
+**Manage Apps** on the iPhone: tap an app to see its details. At the top are its icon and name; the owner taps **✏️** beside them to rename it or change its icon. Below: **About** (when it was made, its owner, records, where it lives), then **Sharing**, **Errors**, **Design** and **Technical** (tap one for more), then the actions: **Re-download all data**, **Remove from this device** (the cloud copy and other devices keep it) and, for an app you own on this phone or in iCloud Drive, **Delete App**. Tap **‹** (or swipe from the left edge) to go back to the list. Apps open from the menu (☰). Deleting a Dropbox or OneDrive app for everyone is done on a computer.
 
 **View only.** When an app is shared with you as **Read-Only** (in iCloud Drive, *View only*), the iPhone shows **View only** under the app's name and leaves out **+**, **Edit**, **Delete** and the message box: you can read everything, not change it. If a change was made on the iPhone anyway, the next sync says it wasn't saved; **App info → Re-download all data** puts the app back as it really is.
 
@@ -1185,7 +1185,7 @@ On an iPhone, the cloud dots in the menu turn red while it's offline, and go bac
 
 ## Manage Apps
 
-**✏️ Manage Apps** (in the sidebar) lists every app on this device in two tabs:
+**🔧 Manage Apps** (in the sidebar) lists every app on this device in two tabs:
 
 - **Owner**: apps you own. Columns show **Members**, **Records**, **Size**, **Baseline** and **Changed**, as room allows.
 - **Shared with me**: apps others shared with you, with your **Access**, the **Owner** and when it last **Synced**.
@@ -1218,7 +1218,7 @@ Only cloud apps can be shared: Dropbox, OneDrive, iCloud Drive or a network shar
 
 Invited people show as **Pending** until they accept. Change someone's access with the menu on their row; remove them with the trash icon (**Remove?** → **Yes**).
 
-**iCloud Drive:** on a Mac, the app's **⋮** has **👥 Invite Users…**: the Mac's own sharing menu. Leave **Share a Link**, choose whether **People you choose can edit** or only view, and send it with **Messages** or **Mail**. Once it's shared, **🔐 Manage User Access…** opens iCloud's sharing window: everyone who has it, where you change anyone to view only or can edit, add people, or stop sharing. iCloud doesn't tell apps who has a folder, so *RacerX* shows no member list for iCloud apps. On an iPhone or iPad: **Manage Apps** → the app → **👥 Invite Users…**; once it's shared, **🔐 Manage User Access…** opens the Files app where the app's folder is: touch and hold it → **Manage Shared Folder** (iOS doesn't let apps open that window themselves). In landscape, Manage Apps also shows each app's **Sharing** and **Records**. iCloud for Windows can't start sharing. They join with **Add App** → **Join someone else's app** → **iCloud Drive**.
+**iCloud Drive:** on a Mac, the app's **⋮** has **👥 Invite Users…**: the Mac's own sharing menu. Leave **Share a Link**, choose whether **People you choose can edit** or only view, and send it with **Messages** or **Mail**. Once it's shared, **🔐 Manage User Access…** opens iCloud's sharing window: everyone who has it, where you change anyone to view only or can edit, add people, or stop sharing. iCloud doesn't tell apps who has a folder, so *RacerX* shows no member list for iCloud apps. On an iPhone or iPad: **Manage Apps** → the app → **Sharing** → **👥 Invite Users…**; once it's shared, **🔐 Manage User Access…** opens the Files app where the app's folder is: touch and hold it → **Manage Shared Folder** (iOS doesn't let apps open that window themselves). In landscape, Manage Apps also shows each app's **Sharing** and **Records**. iCloud for Windows can't start sharing. They join with **Add App** → **Join someone else's app** → **iCloud Drive**.
 
 **Network File Share:** give the person's account access to the shared folder on the server (on a Mac, System Settings → General → Sharing → File Sharing; on Windows, the folder's Properties → Sharing → Advanced Sharing → Permissions). They join with **Add App** → **Join someone else's app** → **Network File Share**. If someone else manages the share (at work, often IT), ask them to give the person access. Phones and tablets can't open network-share apps.
 
@@ -1521,7 +1521,7 @@ If the second fails, delete `backend\node_modules` and run `build.ps1` again.
 
 **Support Dashboard.** The first place to look: each app's status, **Last checked**, the problem under it in red (point at it for details), and the **Sync Log** and **Notifications**.
 
-**App info.** **Manage Apps** → **⋮** → **ℹ️ App info…**, on a computer or the iPhone. The app's icon and name are at the top. For the owner, **Edit name & icon** changes them: click (tap) the icon to pick another, or change the name, then **Save**. Below that, in sections: **About** (what the app is for, when it was created, its owner, how many records it has and when one last changed, and when it was added to this device: useful to tell two apps with the same name apart), **Storage & sharing** (where it lives, your access or whether it's shared, last sync), **Design** (its tables and reports, and which design revision this device has against the cloud's) and **Technical** (its folder and app id), open at first; click (tap) its heading to close it.
+**App info.** On a computer: **Manage Apps** → **⋮** → **ℹ️ App info…**. On the iPhone: **Manage Apps** → tap the app (its details are the iPhone's App info). The app's icon and name are at the top. For the owner, **Edit name & icon** changes them: click (tap) the icon to pick another, or change the name, then **Save**. Below that, in sections: **About** (what the app is for, when it was created, its owner, how many records it has and when one last changed, and when it was added to this device: useful to tell two apps with the same name apart), **Storage & sharing** (where it lives, your access or whether it's shared, last sync), **Design** (its tables and reports, and which design revision this device has against the cloud's) and **Technical** (its folder and app id), open at first; click (tap) its heading to close it.
 
 **SQL Viewer.** Read-only queries on the local database. Useful ones:
 
