@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 45
+version: 46
 ---
 
 # Welcome
@@ -733,7 +733,7 @@ Each save of a design gets the next revision number, and a device only takes a d
 
 1. Click **ⓘ** above the apps. Green: up to date. Amber: can't reach the storage right now; changes wait safely on this device. Red: something needs you. Gray: paused on this device. Blue: syncing right now.
 2. Untick every app but **Practice 2**. The **Sync Log** now shows only its lines, plus the lines that aren't about any one app (signing in, searching for apps), which always show for context.
-3. Open the **Errors** tab. Every error on this device is here, newest first. An error you haven't looked at turns its app's dot red until you've seen it. To see just one app's errors, use **Manage Apps** → its **⋮** → **⚠️ Errors…**.
+3. Open the **Errors** tab. Every error on this device is here, newest first. An error you haven't looked at turns its app's dot red until you've seen it. To see just one app's errors, use **Manage Apps** → its **⋮** → **⚠️ Errors…** (on a computer they open in the pane on the right).
 
 ### What you learned
 
@@ -1137,7 +1137,7 @@ Tick the box beside an app to show its lines; untick it to hide them. The box in
 
 Lines that don't belong to a single app always show, whichever apps you tick: signing in or out of a storage, searching for apps, and checks that cover the whole storage. This is on purpose. When an app has a problem, these lines give the context around it: if an app couldn't download just after you were signed out, or right after a search for apps, you see both together.
 
-**Choosing which apps the Errors tab shows** works the same way: on the Errors tab every app has a box, and **General** has its own. To see one app's errors straight away, open **Manage Apps** → the app's **⋮** → **⚠️ Errors…**: the dashboard opens on the Errors tab with only that app ticked.
+**Choosing which apps the Errors tab shows** works the same way: on the Errors tab every app has a box, and **General** has its own. To see one app's errors straight away, open **Manage Apps** → the app's **⋮** → **⚠️ Errors…**: on a computer they open in the pane on the right of Manage Apps, with **Copy** and **Clear Errors** for that app; on the iPhone, the Support Dashboard opens on that app's errors, and **Done** brings you back.
 
 **New errors turn dots red.** An error you haven't looked at yet turns its app's dot red (and says *1 new error*), and so the dot beside Support Dashboard. Once you've opened the Errors tab and seen it, the dots go back to their usual color. While any error is new, the **Errors** tab has a red ● after its name. A problem reaching the cloud (offline) isn't an error: it shows amber and isn't listed. The same error happening again turns it red again.
 
@@ -1190,14 +1190,14 @@ On an iPhone, the cloud dots in the menu turn red while it's offline, and go bac
 - **Owner**: apps you own. Columns show **Members**, **Records**, **Size**, **Baseline** and **Changed**, as room allows.
 - **Shared with me**: apps others shared with you, with your **Access**, the **Owner** and when it last **Synced**.
 
-Each app has a **⋮** menu. What's in it depends on your role and the storage:
+Each app has a **⋮** menu. What's in it depends on your role and the storage. **App info**, **Sync settings**, **Errors** and **Invite & Manage Users** open in a pane on the right of the list (it slides in; choosing another of them, or another app's, changes it in place; **×** closes it). The rest act straight away:
 
 | Item | Who | What it does |
 |---|---|---|
 | **👥 Invite Users…** / **🔐 Manage User Access…** | Owner, iCloud apps on a Mac (Manage once it's shared) | The Mac's own iCloud sharing: invite people; see who has it and change or remove their access |
-| **👥 Invite & Manage Users…** | Owner (Dropbox, OneDrive, network share; iCloud on Windows) | Opens the Sharing panel |
+| **👥 Invite & Manage Users…** | Owner (Dropbox, OneDrive, network share; iCloud on Windows) | Sharing, in the pane |
 | **🔄 Sync settings…** | Owner, cloud apps | The app's description, and **Check for changes**: **While in front: every … seconds** (blank is the default: 5 minutes on Dropbox, 10 on OneDrive; 0 means only when the app opens) and **While in the background: every … seconds** (blank or 0 is off, the default). These apply to every device that uses the app. **Save** is gray until you change something |
-| **ℹ️ App info…** | Everyone | When the app was created, its owner, records, where it lives, last sync, its tables and reports, and which design revision this device has. The owner also renames the app and changes its icon here: click **✏️ Edit name & icon**, then Save or Cancel (on the iPhone too) |
+| **ℹ️ App info…** | Everyone | When the app was created, its owner, records, where it lives, last sync, its tables and reports, and which design revision this device has. The app's icon and name are at the top; the owner clicks **✏️** beside them to rename it or change its icon, then **Save**. In the pane |
 | **↺ Re-download all data** | Everyone (cloud apps) | Fetches the app's data again and merges it in |
 | **✏️ Schema Editor** | Owner | Design the app |
 | **➡ Import Data from CSVs** / **⬅ Export Data to CSVs** | Owner | Add rows from CSV files; write the data to CSV files |
