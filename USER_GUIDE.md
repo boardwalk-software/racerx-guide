@@ -707,7 +707,7 @@ Then follow the steps for the storage you chose.
 
 ### Part 2: A new name and icon
 
-1. On device A: **Manage Apps** → **Practice**'s **⋮** → **App info…** → **Edit name & icon**. Rename it `Practice 2`, pick a new icon, and click **Save**.
+1. On device A: **Manage Apps** → **Practice**'s **⋮** → **✏️ Edit name & icon…**. Rename it `Practice 2`, pick a new icon, and click **Save**.
 2. On device B: open the **Support Dashboard** and click **Sync** on the app's row.
 
 **Check your result:** device B shows **Practice 2** with the new icon.
