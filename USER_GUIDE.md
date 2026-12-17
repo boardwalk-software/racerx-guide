@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 43
+version: 44
 ---
 
 # Welcome
@@ -1521,7 +1521,7 @@ If the second fails, delete `backend\node_modules` and run `build.ps1` again.
 
 **Support Dashboard.** The first place to look: each app's status, **Last checked**, the problem under it in red (point at it for details), and the **Sync Log** and **Notifications**.
 
-**App info.** **Manage Apps** → **⋮** → **ℹ️ App info…**, on a computer or the iPhone. For the owner, the app's icon and name are at the top: click (tap) the icon to pick another, or change the name, then **Save**. Below that, in sections: **About** (what the app is for, when it was created, its owner, how many records it has and when one last changed, and when it was added to this device: useful to tell two apps with the same name apart), **Storage & sharing** (where it lives, your access or whether it's shared, last sync), **Design** (its tables and reports, and which design revision this device has against the cloud's) and **Technical**, closed until you open it (its folder and app id).
+**App info.** **Manage Apps** → **⋮** → **ℹ️ App info…**, on a computer or the iPhone. The app's icon and name are at the top. For the owner, **Edit name & icon** changes them: click (tap) the icon to pick another, or change the name, then **Save**. Below that, in sections: **About** (what the app is for, when it was created, its owner, how many records it has and when one last changed, and when it was added to this device: useful to tell two apps with the same name apart), **Storage & sharing** (where it lives, your access or whether it's shared, last sync), **Design** (its tables and reports, and which design revision this device has against the cloud's) and **Technical** (its folder and app id), open at first; click (tap) its heading to close it.
 
 **SQL Viewer.** Read-only queries on the local database. Useful ones:
 
