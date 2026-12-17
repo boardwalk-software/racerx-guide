@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 42
+version: 43
 ---
 
 # Welcome
@@ -204,7 +204,7 @@ To share a cloud app later, open **Manage Apps** and choose **Invite & Manage Us
 **Adding apps on the iPhone** (**Add App**):
 
 - **Start from an example**: a ready-made app with sample data, kept on this device or in iCloud Drive.
-- **Add my apps from my other devices**: **iCloud Drive** (the folder your Mac uses for its apps; the phone asks you to choose it the first time, then remembers it), **Dropbox** or **OneDrive**. If you're signed out of one, tapping it signs you in first.
+- **Add my apps from my other devices**: **iCloud Drive** (the folder your Mac uses for its apps; the phone asks you to choose it the first time, then remembers it), **Dropbox** or **OneDrive**. If you're signed out of one, tapping it signs you in first. Apps it finds in Dropbox or OneDrive are added straight away (the sheet says **Added**) and download in the background, so their records are there when you open them. To take one off the phone, use **Manage Apps** → **⋮** → **Remove from this device**; searching again brings it back.
 - **Join someone else's app**: **iCloud Drive** (choose the folder they shared, after accepting the invitation), **OneDrive** (paste the link they sent you) or **Dropbox** (accept the invitation email, then **Look in my Dropbox**).
 
 **The cloud dots** at the bottom of the menu show each cloud's state:
