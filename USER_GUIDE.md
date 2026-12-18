@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 50
+version: 51
 ---
 
 # Welcome
@@ -105,6 +105,8 @@ Planned improvements:
 | iCloud Drive | Yes | Use apps made elsewhere; can't create them or do owner tasks | No (Apple doesn't make iCloud Drive for Linux) | Yes |
 | Network File Share (SMB) | Yes | Yes | Yes | No |
 
+*During the first beta, new apps can't be put on a network share; that comes in a later beta. Apps already on a network share keep working.*
+
 A free Dropbox or OneDrive account is enough to get started. You can also use *RacerX* with no account at all: apps kept on this device only need no sign-in.
 
 # Getting Started
@@ -173,7 +175,7 @@ Click **＋ Add App** in the sidebar. It offers three choices:
 
 Then click **Deploy**. The dialog shows each step as it works, and the app appears in the sidebar.
 
-**Adding your apps from other devices:** tick where your apps live (**Dropbox**, **OneDrive**, **Network File Share**, **iCloud Drive**), then search. *RacerX* lists everything there that isn't on this device yet; click **Add** for each one you want. For a network share you're asked to choose the share's folder; on Windows you may be asked to choose your iCloud Drive folder.
+**Adding your apps from other devices:** tick where your apps live (**Dropbox**, **OneDrive**, **iCloud Drive**; network shares in a later beta), then search. *RacerX* lists everything there that isn't on this device yet; click **Add** for each one you want. For a network share you're asked to choose the share's folder; on Windows you may be asked to choose your iCloud Drive folder.
 
 **Joining someone else's app:** choose where the owner shared it, and follow the steps shown. They're different for each storage; **Tutorial 4** walks through all of them.
 
@@ -187,7 +189,7 @@ When you create an app you choose its storage. You can't move an app to differen
 | **Dropbox** | You want the app on several devices, or to share it, and you use Dropbox. The app goes in the app's own folder in your Dropbox; you don't choose a folder. |
 | **OneDrive** | The same, for OneDrive. |
 | **iCloud Drive** | You and the people you share with use Macs and iPhones. Create iCloud apps on a Mac, iPhone or iPad. Windows can use iCloud apps made elsewhere but can't create them or do owner tasks; Linux can't use iCloud Drive. |
-| **Network File Share** | The app should live on a NAS or a shared server folder. You choose the folder. Only Mac, Windows and Linux computers can open these apps: phones and tablets can't. |
+| **Network File Share** | *Not offered during the first beta.* The app should live on a NAS or a shared server folder. You choose the folder. Only Mac, Windows and Linux computers can open these apps: phones and tablets can't. |
 
 To share a cloud app later, open **Manage Apps** and choose **Invite & Manage Users** from the app's **⋮** menu (for an iCloud app on a Mac, **Invite Users**).
 
@@ -679,7 +681,7 @@ On device A:
 
 1. Click **＋ Add App** → **Create a new app**.
 2. **Start from:** **Blank app**. **Name:** `Practice`.
-3. **Storage:** choose the cloud storage you want to try: **Dropbox**, **OneDrive**, **iCloud Drive** or **Network File Share**. Not **Local (offline)**: a local app stays on device A and can never reach device B.
+3. **Storage:** choose the cloud storage you want to try: **Dropbox**, **OneDrive** or **iCloud Drive** (network shares come in a later beta). Not **Local (offline)**: a local app stays on device A and can never reach device B.
 4. Click **Deploy**.
 
 Then follow the steps for the storage you chose.
