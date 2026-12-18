@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 49
+version: 50
 ---
 
 # Welcome
@@ -1237,6 +1237,21 @@ Invited people show as **Pending** until they accept. Change someone's access wi
 **Owner-only actions are checked with the storage itself.** *RacerX* asks Dropbox, OneDrive or iCloud who owns the app, rather than trusting a file in the app's folder that a member could change. If it can't confirm you're the owner, it doesn't let the action happen. That's why Windows can't do owner tasks on iCloud apps: Windows can't ask iCloud who owns a folder.
 
 **When an owner deletes an app,** members' devices remove it at their next check and show a notification (also kept in the Support Dashboard's **Notifications**).
+
+
+## Who owns an app
+
+The **owner** is the person whose account created the app. Only the owner can design it, share it, publish a baseline and delete it for everyone. *RacerX* never takes anyone's word for who the owner is: it asks the storage (Dropbox, iCloud, your computer for a network share). A member can't make themselves the owner.
+
+**Can the owner change?** That depends on where the app lives:
+
+| Where the app lives | Changing the owner |
+|---|---|
+| **Dropbox** | Possible: Dropbox lets the owner hand a shared folder to a member who has added it to their Dropbox. In *RacerX* this will be **Make owner** in the Sharing panel (coming; until then, use Dropbox's website, and *RacerX* follows once Dropbox confirms it) |
+| **OneDrive (personal account)** | Not possible: the app's files live in the owner's own OneDrive. To hand an app over, the new owner creates a new app and imports the data |
+| **OneDrive (work or school account)** | Your organization can give several people owner-level rights. How *RacerX* handles that is still being tested |
+| **iCloud Drive** | Not possible: Apple doesn't allow a shared folder to change owner |
+| **Network share** | Up to the server's administrator. How *RacerX* handles a change is still being tested |
 
 ## AI keys
 
