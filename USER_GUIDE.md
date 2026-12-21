@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 51
+version: 52
 ---
 
 # Welcome
@@ -188,7 +188,7 @@ When you create an app you choose its storage. You can't move an app to differen
 | **Local (offline)** | The app is just for you, on this device. It isn't in the cloud and no one else can open it. |
 | **Dropbox** | You want the app on several devices, or to share it, and you use Dropbox. The app goes in the app's own folder in your Dropbox; you don't choose a folder. |
 | **OneDrive** | The same, for OneDrive. |
-| **iCloud Drive** | You and the people you share with use Macs and iPhones. Create iCloud apps on a Mac, iPhone or iPad. Windows can use iCloud apps made elsewhere but can't create them or do owner tasks; Linux can't use iCloud Drive. |
+| **iCloud Drive** | You and the people you share with use Macs and iPhones. Create iCloud apps on a Mac, iPhone or iPad. Windows can use iCloud apps made elsewhere, but creating them and owner tasks need a Mac, iPhone or iPad; Linux can't use iCloud Drive. |
 | **Network File Share** | *Not offered during the first beta.* The app should live on a NAS or a shared server folder. You choose the folder. Only Mac, Windows and Linux computers can open these apps: phones and tablets can't. |
 
 To share a cloud app later, open **Manage Apps** and choose **Invite & Manage Users** from the app's **⋮** menu (for an iCloud app on a Mac, **Invite Users**).
@@ -1236,7 +1236,7 @@ Invited people show as **Pending** until they accept. Change someone's access wi
 | Publish Baseline, Delete App | Yes | No | No |
 | Re-download, App info, Remove from Navigation | Yes (Delete instead of Remove) | Yes | Yes |
 
-**Owner-only actions are checked with the storage itself.** *RacerX* asks Dropbox, OneDrive or iCloud who owns the app, rather than trusting a file in the app's folder that a member could change. If it can't confirm you're the owner, it doesn't let the action happen. That's why Windows can't do owner tasks on iCloud apps: Windows can't ask iCloud who owns a folder.
+**Owner-only actions are checked with the storage itself.** *RacerX* asks Dropbox, OneDrive or iCloud who owns the app, rather than trusting a file in the app's folder that a member could change. If it can't confirm you're the owner, it doesn't let the action happen. **For iCloud apps, use a Mac, iPhone or iPad for owner tasks.** iCloud for Windows doesn't tell *RacerX* who owns an app, so on Windows you're treated as someone it's shared with, even if you're the owner and signed in with the same Apple Account. You can still use the app and its records there.
 
 **When an owner deletes an app,** members' devices remove it at their next check and show a notification (also kept in the Support Dashboard's **Notifications**).
 
@@ -1422,7 +1422,7 @@ Apps on this device only, on a network share or in iCloud Drive don't depend on 
 
 **Does *RacerX* work without the internet?** Yes. See **Working offline**.
 
-**Why can't I create an iCloud app on Windows?** Windows can't ask iCloud who owns a folder, so the owner couldn't share or delete it from Windows. Create it on a Mac, iPhone or iPad; Windows can then use it.
+**Why can't I create an iCloud app on Windows?** iCloud for Windows doesn't tell *RacerX* who owns an app, so it couldn't treat you as the owner there: you couldn't share the app, change its design or delete it. Create it on a Mac, iPhone or iPad; Windows can then use it.
 
 ## Storage locations
 
