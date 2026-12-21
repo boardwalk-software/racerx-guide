@@ -1,6 +1,6 @@
 ---
 title: User Guide
-version: 52
+version: 53
 ---
 
 # Welcome
@@ -177,7 +177,7 @@ Then click **Deploy**. The dialog shows each step as it works, and the app appea
 
 **Adding your apps from other devices:** tick where your apps live (**Dropbox**, **OneDrive**, **iCloud Drive**; network shares in a later beta), then search. *RacerX* lists everything there that isn't on this device yet; click **Add** for each one you want. For a network share you're asked to choose the share's folder; on Windows you may be asked to choose your iCloud Drive folder.
 
-**Joining someone else's app:** choose where the owner shared it, and follow the steps shown. They're different for each storage; **Tutorial 4** walks through all of them.
+**Joining someone else's app:** choose where the owner shared it, and follow the steps shown. They're different for each storage; **Tutorial 4** walks through all of them. An app is always two folders in the storage, its **app** folder and its **data** folder (see **Where an app lives**), and the owner shares both with you.
 
 ## Where an app lives
 
@@ -191,7 +191,14 @@ When you create an app you choose its storage. You can't move an app to differen
 | **iCloud Drive** | You and the people you share with use Macs and iPhones. Create iCloud apps on a Mac, iPhone or iPad. Windows can use iCloud apps made elsewhere, but creating them and owner tasks need a Mac, iPhone or iPad; Linux can't use iCloud Drive. |
 | **Network File Share** | *Not offered during the first beta.* The app should live on a NAS or a shared server folder. You choose the folder. Only Mac, Windows and Linux computers can open these apps: phones and tablets can't. |
 
-To share a cloud app later, open **Manage Apps** and choose **Invite & Manage Users** from the app's **⋮** menu (for an iCloud app on a Mac, **Invite Users**).
+**Every cloud app is two folders,** side by side in *RacerX*'s `racerx` folder, both named after the app and a short id:
+
+- **`Name (a1b2c3) app`**: the app itself (its design, name and icon). Only the owner changes it; people it's shared with can only read it.
+- **`Name (a1b2c3) data`**: its records. People with Read-Write access change it; Read-Only people only read it.
+
+The storage itself enforces this, so a member can't change the app's design even outside *RacerX*. Don't rename or move these folders.
+
+To share a cloud app later, open **Manage Apps** and choose **Invite & Manage Users** from the app's **⋮** menu.
 
 ## Using *RacerX* on your iPhone
 
@@ -206,8 +213,11 @@ To share a cloud app later, open **Manage Apps** and choose **Invite & Manage Us
 **Adding apps on the iPhone** (**Add App**):
 
 - **Start from an example**: a ready-made app with sample data, kept on this device or in iCloud Drive.
-- **Add my apps from my other devices**: **iCloud Drive** (the folder your Mac uses for its apps; the phone asks you to choose it the first time, then remembers it), **Dropbox** or **OneDrive**. If you're signed out of one, tapping it signs you in first. Apps it finds in Dropbox or OneDrive are added straight away (the sheet says **Added**) and download in the background, so their records are there when you open them. To take one off the phone, use **Manage Apps** → the app → **Remove from this device**; searching again brings it back.
-- **Join someone else's app**: **iCloud Drive** (choose the folder they shared, after accepting the invitation), **OneDrive** (paste the link they sent you) or **Dropbox** (accept the invitation email, then **Look in my Dropbox**).
+- **Add my apps from my other devices**: **iCloud Drive** (the folder your Mac uses for its apps; the phone asks you to choose it the first time, then remembers it), **Dropbox** or **OneDrive**. If you're signed out of one, tapping it signs you in first. *RacerX* lists the apps it finds that aren't on the phone yet: tap one (or **Add**, or **Add all**) to add it. The first one opens; the rest download in the background, so their records are there when you open them. To take one off the phone, use **Manage Apps** → the app → **Remove from this device**; searching again brings it back.
+- **Join someone else's app**:
+  - **iCloud Drive**: the owner sends two invitations, one for the app and one for its data. Accept both (Messages or Mail). Then *RacerX* guides you through two picks: **Step 1 of 2**, choose the app's folder (its name ends in "app"); **Step 2 of 2**, choose its data folder (its name ends in "data", usually beside it). Shared folders are in iCloud Drive, or under **Shared** in Files. If you choose the wrong folder, *RacerX* says what you chose and what to choose instead.
+  - **OneDrive**: paste the **whole** message the owner sent you (it has two links, both needed), then **Add the app**.
+  - **Dropbox**: once the owner has invited your Dropbox account, **Look in my Dropbox**. Dropbox itself sends no email; the owner tells you. *RacerX* adds the app's two folders to your Dropbox.
 
 **The cloud dots** at the bottom of the menu show each cloud's state:
 
@@ -217,7 +227,7 @@ To share a cloud app later, open **Manage Apps** and choose **Invite & Manage Us
 
 While the phone is offline, its apps keep working with the copy on the phone; changes upload once it's back online.
 
-**Manage Apps** on the iPhone: tap an app to see its details. At the top are its icon and name; the owner taps **✏️** beside them to rename it or change its icon. Below: **About** (when it was made, its owner, records, where it lives), then **Sharing**, **Errors**, **Design** and **Technical** (tap one for more), then the actions: **Re-download all data**, **Remove from this device** (the cloud copy and other devices keep it) and, for an app you own on this phone or in iCloud Drive, **Delete App**. Tap **‹** (or swipe from the left edge) to go back to the list. Apps open from the menu (☰). Deleting a Dropbox or OneDrive app for everyone is done on a computer.
+**Manage Apps** on the iPhone: tap an app to see its details. At the top are its icon and name; the owner taps **✏️** beside them to rename it or change its icon. Below: **About** (when it was made, its owner, records, where it lives), then **Sharing**, **Errors**, **Design** and **Technical** (tap one for more), then the actions: **Re-download all data**, **Remove from this device** (the cloud copy and other devices keep it) and, for an app you own on this phone or in iCloud Drive, **Delete App**. For an iCloud app you own, **Sharing** has **Step 1 of 2: share the app…** (choose View only) and **Step 2 of 2: share its data…** (Can edit, or View only), each opening iCloud's share sheet, and **Manage User Access…** once it's shared. Tap **‹** (or swipe from the left edge) to go back to the list. Apps open from the menu (☰). Deleting a Dropbox or OneDrive app for everyone is done on a computer.
 
 **View only.** When an app is shared with you as **Read-Only** (in iCloud Drive, *View only*), the iPhone shows **View only** under the app's name and leaves out **+**, **Edit**, **Delete** and the message box: you can read everything, not change it. If a change was made on the iPhone anyway, the next sync says it wasn't saved; **App info → Re-download all data** puts the app back as it really is.
 
@@ -453,29 +463,30 @@ You'll need: two people (or two of your own accounts on two computers), and a cl
 1. In **Manage Apps**, click Shared CRM's **⋮** and choose **👥 Invite & Manage Users…**. The **Sharing** panel opens beside the list.
 2. Under **Invite by email**, type the other person's email (the one their Dropbox or Microsoft account uses).
 3. Choose their access: **Read-Write** or **Read-Only**.
-4. Click **Invite**.
-   - **Dropbox** sends them an invitation email.
-   - **OneDrive** also gives you a share link, with **✉ Email** and **Copy** buttons. Send them the link: they'll paste it to join.
+4. Click **Invite**. *RacerX* shares both of the app's folders with them (the app folder read-only, the data folder with the access you chose).
+5. *RacerX* shows a message to send them, with **✉ Email** and **Copy**. Send it: Dropbox and OneDrive don't email them anything themselves. For OneDrive the message has two links, and they'll paste the whole message to join. The same buttons stay on their row in the member list.
 
 **iCloud Drive (on a Mac):**
 
-1. In **Manage Apps**, click Shared CRM's **⋮** and choose **👥 Invite Users…**. The Mac's own sharing menu opens.
-2. Leave **Share a Link**; choose whether **People you choose can edit** or only view.
-3. Choose **Messages** or **Mail** (or someone shown) and send it to their Apple account.
+1. In **Manage Apps**, click Shared CRM's **⋮** and choose **👥 Invite & Manage Users…**. The **Sharing** panel says "An app is two folders. Share both with the same person."
+2. **Step 1 of 2: the app** → **Share…**. In the Mac's sharing menu, leave **Share a Link** with **People you choose**, choose **View only** (only you change the app itself), and send it with **Messages** or **Mail**.
+3. **Step 2 of 2: its data** → **Share…**. The same, but choose **Can edit** (or **View only** for someone who should only read).
 
-**Check your result:** for Dropbox and OneDrive, the person appears in the member list, marked **Pending** until they accept.
+Each step shows **Shared ✓** once done. On an iPhone or iPad the same two steps are under **Manage Apps** → the app → **Sharing**.
+
+**Check your result:** for Dropbox and OneDrive, the person appears in the member list (**Pending** until their account has the folders). If the list says they have only one of the two folders, invite them again to finish.
 
 ### Part 3 (member): Join the app
 
 The other person opens *RacerX* on their own computer, clicks **＋ Add App** → **Join someone else's app**, and chooses where it was shared:
 
-- **Dropbox**: open the invitation email from Dropbox and click the button to open the shared folder (this adds it to their Dropbox). Then come back and click **Search**.
-- **OneDrive**: copy the link the owner sent, paste it into **Paste the link the owner sent you…**, and click **Find App**.
-- **iCloud Drive**: open the invitation (Messages or Mail) and accept it, wait for the folder to appear in iCloud Drive, then click **Search**.
+- **Dropbox**: click **Search**. (Dropbox sends no email; *RacerX* finds the app's two folders shared with their account and adds them to their Dropbox.)
+- **OneDrive**: copy the **whole** message the owner sent (both links are needed), paste it into **Paste the whole message the owner sent you…**, and click **Find App**.
+- **iCloud Drive**: open both invitations (Messages or Mail) and accept them, wait for both folders to appear in iCloud Drive, then click **Search**.
 
 Then click **Add** next to **Shared CRM**.
 
-**On an iPhone:** **Add App** → **Join someone else's app**. For Dropbox, **Look in my Dropbox** after accepting the email; for OneDrive, paste the link; for iCloud Drive, choose the shared folder.
+**On an iPhone:** **Add App** → **Join someone else's app**. For Dropbox, **Look in my Dropbox**; for OneDrive, paste the whole message; for iCloud Drive, accept both invitations, then choose the app's folder (**Step 1 of 2**) and its data folder (**Step 2 of 2**).
 
 **Check your result:** Shared CRM is in the member's sidebar, and on the **Shared with me** tab of their **Manage Apps**, with their access and the owner shown.
 
@@ -500,7 +511,7 @@ To remove a member, click the trash icon on their row in the Sharing panel and c
 
 ### What you learned
 
-- Inviting someone to a cloud app, and the differences between Dropbox, OneDrive and iCloud Drive.
+- Inviting someone to a cloud app (both of its folders), and the differences between Dropbox, OneDrive and iCloud Drive.
 - Joining an app someone shared with you.
 - What owners, Read-Write members and Read-Only members can do.
 
@@ -778,9 +789,9 @@ You'll need: a cloud storage account (Dropbox, OneDrive or iCloud Drive); a comp
 
 ### Part 3: Share the board with the tablet
 
-Share the app with the tablet's own account as **Read-Only**: in **Manage Apps**, the app's **⋮** → **👥 Invite & Manage Users…** (Dropbox, OneDrive), the same way as in **Tutorial 4**. For iCloud Drive, on a Mac choose **👥 Invite Users…** (on an iPhone, **Manage Apps** → the app → **👥 Invite Users…**), and under **People you choose can edit** change it to **can view only** before you send it. Then, on the tablet, join it: **Add App** → **Join someone else's app**.
+Share the app with the tablet's own account as **Read-Only**: in **Manage Apps**, the app's **⋮** → **👥 Invite & Manage Users…** (Dropbox, OneDrive), the same way as in **Tutorial 4**. For iCloud Drive, do both sharing steps (on a Mac, the same **👥 Invite & Manage Users…**; on an iPhone, **Manage Apps** → the app → **Sharing**) and choose **View only** for **both** the app and its data. Then, on the tablet, join it: **Add App** → **Join someone else's app**.
 
-Read-Only means nothing on the tablet can change or delete a message, whoever picks it up. To shut the tablet out, remove its account: **⋮** → **Manage User Access…** (iCloud) or **Invite & Manage Users…** (Dropbox, OneDrive).
+Read-Only means nothing on the tablet can change or delete a message, whoever picks it up. To shut the tablet out, remove its account: **⋮** → **Invite & Manage Users…** (Dropbox, OneDrive: the trash icon on its row; iCloud: **Manage Access…** on both folders).
 
 ### Part 4: Full window, and keep it on
 
@@ -1196,8 +1207,7 @@ Each app has a **⋮** menu. What's in it depends on your role and the storage. 
 
 | Item | Who | What it does |
 |---|---|---|
-| **👥 Invite Users…** / **🔐 Manage User Access…** | Owner, iCloud apps on a Mac (Manage once it's shared) | The Mac's own iCloud sharing: invite people; see who has it and change or remove their access |
-| **👥 Invite & Manage Users…** | Owner (Dropbox, OneDrive, network share; iCloud on Windows) | Sharing, in the pane |
+| **👥 Invite & Manage Users…** | Owner, cloud apps | Sharing, in the pane. For iCloud apps on a Mac: the two sharing steps (app, then data) and **Manage Access…** for each folder |
 | **🔄 Sync settings…** | Owner, cloud apps | The app's description, and **Check for changes**: **While in front: every … seconds** (blank is the default: 5 minutes on Dropbox, 10 on OneDrive; 0 means only when the app opens) and **While in the background: every … seconds** (blank or 0 is off, the default). These apply to every device that uses the app. **Save** is gray until you change something |
 | **ℹ️ App info…** | Everyone | When the app was created, its owner, records, where it lives, last sync, its tables and reports, and which design revision this device has. In the pane |
 | **✏️ Edit name & icon…** | Owner | Rename the app or pick another icon, then **Save**. Everyone it's shared with sees the change after their next sync |
@@ -1205,7 +1215,7 @@ Each app has a **⋮** menu. What's in it depends on your role and the storage. 
 | **🧰 Schema Editor** | Owner | Design the app |
 | **➡ Import Data from CSVs** / **⬅ Export Data to CSVs** | Owner | Add rows from CSV files; write the data to CSV files |
 | **📦 Publish Baseline** | Owner (cloud apps) | Writes a snapshot of all the data, so a new device downloads one file instead of many. Worth doing after a big import |
-| **🗑️ Delete App** | Owner | Deletes the app and all its data from its storage, for everyone it's shared with. Asks you to confirm |
+| **🗑️ Delete App** | Owner | Deletes the app for everyone it's shared with: it leaves a deletion marker in the app folder, which other devices act on, and removes the data folder. Asks you to confirm |
 | **⎋ Remove from Navigation** | Members | Removes it from this device only. It stays in the owner's storage; you can add it back anytime |
 
 **Signed out:** apps you own in a cloud you're signed out of stay on the **Owner** tab marked **Signed out**; click it to sign in.
@@ -1216,12 +1226,14 @@ Only cloud apps can be shared: Dropbox, OneDrive, iCloud Drive or a network shar
 
 **Dropbox and OneDrive:** under **Invite by email**, type the person's email, choose **Read-Write** or **Read-Only**, and click **Invite**.
 
-- Dropbox emails them an invitation. They accept it, then join with **Add App** → **Join someone else's app** → **Dropbox**.
-- OneDrive also gives you a share link (**✉ Email** or **Copy**). They join with **Add App** → **Join someone else's app** → **OneDrive** and paste the link. The link stays available on their row as **Share link**.
+*RacerX* shares **both** of the app's folders with them: the app folder read-only, and the data folder as Read-Write or Read-Only. Then it shows a message to send them (**✉ Email** or **Copy**); the same buttons stay on their row as **Invitation:**. Neither Dropbox nor OneDrive emails them.
 
-Invited people show as **Pending** until they accept. Change someone's access with the menu on their row; remove them with the trash icon (**Remove?** → **Yes**).
+- **Dropbox:** they join with **Add App** → **Join someone else's app** → **Dropbox** → **Search**.
+- **OneDrive:** the message has two links. They join with **Add App** → **Join someone else's app** → **OneDrive** and paste the whole message.
 
-**iCloud Drive:** on a Mac, the app's **⋮** has **👥 Invite Users…**: the Mac's own sharing menu. Leave **Share a Link**, choose whether **People you choose can edit** or only view, and send it with **Messages** or **Mail**. Once it's shared, **🔐 Manage User Access…** opens iCloud's sharing window: everyone who has it, where you change anyone to view only or can edit, add people, or stop sharing. iCloud doesn't tell apps who has a folder, so *RacerX* shows no member list for iCloud apps. On an iPhone or iPad: **Manage Apps** → the app → **Sharing** → **👥 Invite Users…**; once it's shared, **🔐 Manage User Access…** opens the Files app where the app's folder is: touch and hold it → **Manage Shared Folder** (iOS doesn't let apps open that window themselves). In landscape, Manage Apps also shows each app's **Sharing** and **Records**. iCloud for Windows can't start sharing. They join with **Add App** → **Join someone else's app** → **iCloud Drive**.
+Invited people show as **Pending** until their account has the folders. If a row says someone has only one of the two folders, the app won't open for them: invite them again to finish, or remove them. Change someone's access with the menu on their row; remove them with the trash icon (**Remove?** → **Yes**).
+
+**iCloud Drive:** an app is two folders, so it's shared in two steps, with the same person each time. On a Mac, **👥 Invite & Manage Users…** shows **Step 1 of 2: the app** and **Step 2 of 2: its data**, each with **Share…** (the Mac's own sharing menu). For the app choose **View only**: only you change the app itself. For its data choose **Can edit**, or **View only** for someone who should only read. Under **Share a Link**, keep **People you choose**, and send each with **Messages** or **Mail**; they get two invitations and accept both. Once a folder is shared, **Manage Access…** beside it opens iCloud's sharing window: who has it, their access, add people or stop sharing. To take someone off the app, remove them from both folders. iCloud doesn't tell apps who has a folder, so *RacerX* shows no member list for iCloud apps. On an iPhone or iPad: **Manage Apps** → the app → **Sharing** → **Step 1 of 2: share the app…** and **Step 2 of 2: share its data…**; once it's shared, **🔐 Manage User Access…** opens the Files app where the app's folders are: touch and hold each → **Manage Shared Folder** (iOS doesn't let apps open that window themselves). In landscape, Manage Apps also shows each app's **Sharing** and **Records**. iCloud apps are shared from a Mac, iPhone or iPad; iCloud for Windows can't start sharing. They join with **Add App** → **Join someone else's app** → **iCloud Drive** (on an iPhone, two guided picks: the app's folder, then its data folder).
 
 **Network File Share:** give the person's account access to the shared folder on the server (on a Mac, System Settings → General → Sharing → File Sharing; on Windows, the folder's Properties → Sharing → Advanced Sharing → Permissions). They join with **Add App** → **Join someone else's app** → **Network File Share**. If someone else manages the share (at work, often IT), ask them to give the person access. Phones and tablets can't open network-share apps.
 
@@ -1236,14 +1248,16 @@ Invited people show as **Pending** until they accept. Change someone's access wi
 | Publish Baseline, Delete App | Yes | No | No |
 | Re-download, App info, Remove from Navigation | Yes (Delete instead of Remove) | Yes | Yes |
 
-**Owner-only actions are checked with the storage itself.** *RacerX* asks Dropbox, OneDrive or iCloud who owns the app, rather than trusting a file in the app's folder that a member could change. If it can't confirm you're the owner, it doesn't let the action happen. **For iCloud apps, use a Mac, iPhone or iPad for owner tasks.** iCloud for Windows doesn't tell *RacerX* who owns an app, so on Windows you're treated as someone it's shared with, even if you're the owner and signed in with the same Apple Account. You can still use the app and its records there.
+**Owner-only actions are checked with the storage itself.** *RacerX* asks Dropbox, OneDrive or iCloud who owns the app's **app** folder, rather than trusting a file that a member could change; and the storage only lets the owner change that folder. If it can't confirm you're the owner, it doesn't let the action happen. **For iCloud apps, use a Mac, iPhone or iPad for owner tasks.** iCloud for Windows doesn't tell *RacerX* who owns an app, so on Windows you're treated as someone it's shared with, even if you're the owner and signed in with the same Apple Account. You can still use the app and its records there.
 
-**When an owner deletes an app,** members' devices remove it at their next check and show a notification (also kept in the Support Dashboard's **Notifications**).
+**When an owner deletes an app,** *RacerX* first writes a deletion marker in the app folder, then removes the data folder. Members' devices find the marker at their next check, remove the app and show a notification (also kept in the Support Dashboard's **Notifications**).
+
+**If you sign in to a different account,** *RacerX* forgets what the previous account could do in each app until the storage answers again: an app the new account doesn't own moves to **Shared with me**.
 
 
 ## Who owns an app
 
-The **owner** is the person whose account created the app. Only the owner can design it, share it, publish a baseline and delete it for everyone. *RacerX* never takes anyone's word for who the owner is: it asks the storage (Dropbox, iCloud, your computer for a network share). A member can't make themselves the owner.
+The **owner** is the account the storage names as the owner of the app's **app** folder: normally the account that created the app. Only the owner can design it, share it, publish a baseline and delete it for everyone. *RacerX* never takes anyone's word for who the owner is: it asks the storage (Dropbox, OneDrive, iCloud, your computer for a network share), and there's no owner field in any file. A member can't make themselves the owner.
 
 **Can the owner change?** That depends on where the app lives:
 
@@ -1304,11 +1318,11 @@ There are two kinds of storage: a local SQLite database on each device, and file
 
 **The local database.** One file per device (see **Storage locations**). The backend opens two connections: a read-write one for changes, and a read-only one for queries (the SQL Viewer uses the read-only one). Only the Node process opens the file.
 
-**Core tables** include `workspaces` (each app's hidden workspace: name, storage, folder, owner, access), `apps`, `members`, `app_schemas` (each app's design), `upload_queue`, `sync_log`, `sync_cursors`, `sync_state`, `notification_log`, `sharing_log`, `ai_conversations` and `deleted_workspace_paths`.
+**Core tables** include `workspaces` (one row per app: name, storage, its app folder and data folder, whether you own it and your access as the storage last said), `apps`, `members`, `app_schemas` (each app's design), `upload_queue`, `sync_log`, `sync_cursors`, `sync_seen_files`, `notification_log`, `sharing_log` and `ai_conversations`.
 
 **App tables** are created from the app's design: one SQLite table per app table, named `{tableId}_{appId without dashes}`, with a column per field plus `id`, `created_at`, `updated_at`, `created_by` and `updated_by`. Record times are Unix **seconds**; log times are milliseconds.
 
-**One app, one workspace.** Internally every app lives in its own workspace (a folder with a little metadata), which people never see. Sharing, ownership and deletion happen at that level.
+**One app, two folders.** Every cloud app is an **app** folder (design, name, icon; only the owner writes) and a **data** folder (records; members with Read-Write write). Sharing gives each person both; ownership is the app folder's owner; deletion leaves a marker in the app folder.
 
 **Files in storage.** Each saved change is a small JSON file; a delete is a "tombstone" file; a bulk import or a baseline is one larger file holding many records. Newer changes win: when two devices change the same record, the one saved later wins on every device. No merging, no diffs: simple and predictable.
 
@@ -1316,13 +1330,13 @@ There are two kinds of storage: a local SQLite database on each device, and file
 
 The sync engine (`backend/src/sync/`) runs a few kinds of jobs per app, each on its own timer.
 
-**Upload.** Saving a record writes it to the local table and adds a row to `upload_queue` in the same step, so the record shows at once. The upload processor sends each queued change to the app's records folder as `{timestampMs}_{tableId}_{recordId}.json`, then removes it from the queue. A failure leaves it queued, with an attempt count and a next-retry time, and it's retried later; nothing is dropped silently.
+**Upload.** Saving a record writes it to the local table and adds a row to `upload_queue` in the same step, so the record shows at once. The upload processor sends each queued change to the `records` folder in the app's data folder as `{timestampMs}_{tableId}_{recordId}.json`, then removes it from the queue. A failure leaves it queued, with an attempt count and a next-retry time, and it's retried later; nothing is dropped silently. The exception is a change the storage refuses because you have Read-Only access: it's dropped after one try and reported, and the next sync puts the record back as it really is.
 
 **Download.** Each app's download job lists the files added since its last **cursor** (Dropbox's list cursor, OneDrive's delta link, or the newest file seen in a folder), downloads them, applies them to the local tables (tombstones delete), and moves the cursor on. If the provider says the cursor is too old (OneDrive's "resync required"), the job lists everything again in the same run.
 
 **Baseline.** An owner can publish a `baseline.json` snapshot of all records (**Publish Baseline**). A new device applies the baseline first, then only the files written after it. Big imports to cloud storage are uploaded as a baseline or bulk file for the same reason.
 
-**Supervisor.** For Dropbox and OneDrive apps, a supervisor checks whether the owner renamed the app, changed its icon or deleted it (the folder's deletion marker), and members' details. iCloud Drive and network-share apps check the same things at each sync. **A new design** is noticed the same way on every storage: after each sync, the device compares the design's revision number in the cloud with its own and downloads a higher one.
+**Supervisor.** For Dropbox and OneDrive apps, a supervisor checks whether the owner renamed the app, changed its icon or deleted it (the app folder's `_rx_app.json` and deletion marker), and members' details. iCloud Drive and network-share apps check the same things at each sync. **A new design** is noticed the same way on every storage: after each sync, the device compares the design's revision number in the cloud with its own and downloads a higher one.
 
 **Timing.** Foreground interval: 5 minutes by default (10 for OneDrive), or what the owner set. Background: off by default. The engine also checks right away when *RacerX* comes to the front or the device wakes. **Sync**, **Sync All Now** and **Pause** in the Support Dashboard drive these jobs by hand.
 
@@ -1353,26 +1367,26 @@ The fallback file is created readable only by you. On Windows ARM64, keytar has 
 
 ## Cloud storage layout
 
-For Dropbox and OneDrive, everything lives under one top-level folder whose name comes from `CLOUD_ROOT` in `backend/src/cloud-paths.js` (in API paths, all lowercase). iCloud Drive and network shares use the same layout inside the folder you chose.
+For Dropbox and OneDrive, everything lives under one top-level folder, `racerx`. iCloud Drive and network shares use the same layout inside the `racerx` folder you chose. Each app is two folders side by side:
 
 ```text
-/<root>/
-  <app name> (<short id>)/                 ← one folder per app (its hidden workspace)
-    _rx_meta.json                          ← name, owner, created_at
-    apps/
-      <appId>/
-        schema.json                        ← the app's design, with its revision
-        _rx_app_meta.json                  ← the app's name, type and icon
-        PROD/
-          records/
-            <tsMs>_<tableId>_<recordId>.json   ← one change
-            <tsMs>_bulk_<uuid>.json            ← an import or other bulk change
-            baseline.json                      ← owner-published snapshot
-          tombstones/
-            <tsMs>_<tableId>_<recordId>_deleted.json
+/racerx/
+  <app name> (<short id>) app/             ← the app; only the owner writes
+    _rx_app.json                           ← app id, name, icon
+    schema.json                            ← the app's design, with its revision
+    _rx_app_deleted.json                   ← only once the owner deleted the app
+  <app name> (<short id>) data/            ← its records; Read-Write members write
+    _rx_data.json                          ← app id
+    records/
+      <tsMs>_<tableId>_<recordId>.json     ← one change
+      <tsMs>_bulk_<uuid>.json              ← an import or other bulk change
+      baseline.json                        ← owner-published snapshot
+    tombstones/
+      <tsMs>_<tableId>_<recordId>_deleted.json
+    _rx_people/<account>.json              ← each member's display name
 ```
 
-Each app folder is named after the app plus a short id, so two apps with the same name don't collide. A deleted app leaves a small deletion marker in its folder, which members' devices act on. Members' display names come from the provider at runtime and from small "people" files members write; there's no member list file an owner maintains.
+Both folders are named after the app plus the same short id, so two apps with the same name don't collide and *RacerX* can pair them. Anything that changes the app for everyone (its design, name, icon, deletion) is read only from the app folder, which the storage lets only the owner change. A deleted app leaves its app folder with the deletion marker; the data folder is removed. Members' display names come from the provider at runtime and from the small "people" files members write; there's no member list file an owner maintains, and no owner field anywhere.
 
 **Not in storage:** the local database, preferences, sign-in tokens, *RacerX* itself.
 
@@ -1418,11 +1432,11 @@ Apps on this device only, on a network share or in iCloud Drive don't depend on 
 
 **Can I move an app to different storage?** Not yet. Create a new app in the new storage and import the data: export to CSVs, then import.
 
-**Where do I find my app's files in Dropbox or OneDrive?** On the provider's website, in *RacerX*'s own top-level folder, one folder per app.
+**Where do I find my app's files in Dropbox or OneDrive?** On the provider's website, in the `racerx` folder: two folders per app, `Name (a1b2c3) app` and `Name (a1b2c3) data`. An app shared with you through Dropbox appears at the top of your Dropbox instead.
 
 **Does *RacerX* work without the internet?** Yes. See **Working offline**.
 
-**Why can't I create an iCloud app on Windows?** iCloud for Windows doesn't tell *RacerX* who owns an app, so it couldn't treat you as the owner there: you couldn't share the app, change its design or delete it. Create it on a Mac, iPhone or iPad; Windows can then use it.
+**Why can't I create an iCloud app on Windows?** iCloud for Windows doesn't tell *RacerX* who owns a folder. Windows only knows that it isn't the owner, so it treats every iCloud app as shared with you (Read-Write or Read-Only), even when it's signed in with the owner's Apple Account. You couldn't share the app, change its design or delete it there. Create it, and do owner tasks, on a Mac, iPhone or iPad; Windows can then use it and its records.
 
 ## Storage locations
 
@@ -1462,7 +1476,7 @@ The current development build uses the third.
 | Database (Flatpak) | Inside `~/.var/app/com.gansler.RacerX/` |
 | Sign-in tokens | The keyring (libsecret), or the kv.json fallback |
 
-**Cloud storage:** in Dropbox and OneDrive, *RacerX*'s top-level folder (reached through the provider's API; you don't need their desktop programs). In iCloud Drive or on a network share, the folder you chose.
+**Cloud storage:** in Dropbox and OneDrive, the top-level `racerx` folder, two folders per app (reached through the provider's API; you don't need their desktop programs). In iCloud Drive or on a network share, the `racerx` folder you chose.
 
 ## Reset procedures: macOS
 
@@ -1602,7 +1616,7 @@ When **Add App** → **Add my apps from my other devices** searches your storage
 
 **"Dropbox: not signed in."** (or OneDrive) Tick only signed-in storage, or sign in first.
 
-**"No apps found that aren't already on this device."** Everything there is already here. If you expected an app someone shared with you, use **Join someone else's app** instead; a Dropbox share must be accepted from the invitation email first.
+**"No apps found that aren't already on this device."** Everything there is already here. If you expected an app someone shared with you, use **Join someone else's app** instead. An app is found only when both of its folders are there: if the owner shared just one, ask them to finish the invite.
 
 **Apps you expected are missing.** Under the results, the search says which account it looked in, for example *"Searched OneDrive as you@example.com."* If that isn't the account that holds your apps, click the storage's name at the bottom of the sidebar, sign out, sign in to the right account and search again. (iCloud Drive uses the device's own Apple Account: check it in System Settings, or in iCloud for Windows.)
 
@@ -1619,7 +1633,7 @@ FROM sharing_log ORDER BY ts DESC LIMIT 30;
 
 **Run it on both devices** when something looks wrong. The owner's device logs the invite and the provider's reply; the member's device logs its own search or join. Each has half the picture.
 
-**A healthy invite** shows an invite line followed by the provider's reply (a Dropbox invitee, or a OneDrive permission with its roles). If that's there, the invitation reached the provider; a member who can't find the app yet is a separate question (has the Dropbox invitation been accepted? was the OneDrive link pasted?).
+**A healthy invite** shows an invite line for **each** of the app's two folders, each followed by the provider's reply (a Dropbox member, or a OneDrive permission with its roles). If both are there, the invitation reached the provider; a member who can't find the app yet is a separate question (is their Dropbox account the one invited? did they paste the **whole** OneDrive message, with both links? for iCloud, did they accept both invitations?). If only one folder was shared, the owner's member list says so: invite them again to finish.
 
 **Sharing with support:** the query's output is plain text you can copy and send. It's the first thing anyone helping will ask for.
 
