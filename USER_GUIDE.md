@@ -162,7 +162,7 @@ Click **＋ Add App** in the sidebar. It offers three choices:
 
 - **Create a new app**: start from scratch, from an example, or from a spreadsheet or SQLite file. You'll be its owner.
 - **Add my apps from my other devices**: everything you already use on another device, whether you created it or joined it, brought to this device.
-- **Join someone else's app**: an app someone has just shared with you. You'll need their invitation: a link, an email or an iCloud share.
+- **Join someone else's app**: an app someone has just shared with you. You'll need the owner's message, or, for iCloud, their two invitations.
 
 **Creating an app** has three steps in one dialog:
 
