@@ -461,7 +461,7 @@ You'll need: two people (or two of your own accounts on two computers), and a cl
 **Dropbox or OneDrive:**
 
 1. In **Manage Apps**, click Shared CRM's **⋮** and choose **👥 Invite & Manage Users…**. The **Sharing** panel opens beside the list.
-2. Under **Invite by email**, type the other person's email (the one their Dropbox or Microsoft account uses).
+2. Under **Invite**, type the other person's email (the one their Dropbox or Microsoft account uses).
 3. Choose their access: **Read-Write** or **Read-Only**.
 4. Click **Invite**. *RacerX* shares both of the app's folders with them (the app folder read-only, the data folder with the access you chose).
 5. *RacerX* shows a message to send them, with **✉ Email** and **Copy**. Send it: Dropbox and OneDrive don't email them anything themselves. For OneDrive the message has two links, and they'll paste the whole message to join. The same buttons stay on their row in the member list.
@@ -507,7 +507,7 @@ Try it:
 2. **Owner:** in the Sharing panel, change the member's access to **Read-Only**.
 3. **Member:** after the next sync, **+ New** and **Edit** are gone.
 
-To remove a member, click the trash icon on their row in the Sharing panel and confirm with **Yes**.
+The Sharing panel has two sections: **Invite** at the top and **People with access** below it. To remove a member, click the trash icon on their row under **People with access** and confirm with **Yes**.
 
 ### What you learned
 
@@ -1224,7 +1224,7 @@ Each app has a **⋮** menu. What's in it depends on your role and the storage. 
 
 Only cloud apps can be shared: Dropbox, OneDrive, iCloud Drive or a network share. Open **Manage Apps** → the app's **⋮** → **👥 Invite & Manage Users…** (iCloud on a Mac: see below). The Sharing panel opens beside the list (drag its edge to resize it) and lists the members, with a search box when there are many.
 
-**Dropbox and OneDrive:** under **Invite by email**, type the person's email, choose **Read-Write** or **Read-Only**, and click **Invite**.
+**Dropbox and OneDrive:** under **Invite**, type the person's email, choose **Read-Write** or **Read-Only**, and click **Invite**.
 
 *RacerX* shares **both** of the app's folders with them: the app folder read-only, and the data folder as Read-Write or Read-Only. Then it shows a message to send them (**✉ Email** or **Copy**); the same buttons stay on their row as **Invitation:**. Neither Dropbox nor OneDrive emails them.
 
