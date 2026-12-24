@@ -464,7 +464,7 @@ You'll need: two people (or two of your own accounts on two computers), and a cl
 2. Under **Invite**, type the other person's email (the one their Dropbox or Microsoft account uses).
 3. Choose their access: **Read-Write** or **Read-Only**.
 4. Click **Invite**. *RacerX* shares both of the app's folders with them (the app folder read-only, the data folder with the access you chose).
-5. *RacerX* shows a message to send them, with **✉ Email** and **Copy**. Send it: Dropbox and OneDrive don't email them anything themselves. For OneDrive the message has two links, and they'll paste the whole message to join. You can reword the message or add your own text above or below it, as long as the two links stay exactly as they are: *RacerX* reads only the links. The same buttons stay on their row in the member list.
+5. *RacerX* shows a message to send them, with **✉ Email** and **Copy** (on a Mac also **Share…**, for Messages, AirDrop and your other apps). Send it: Dropbox and OneDrive don't email them anything themselves. For OneDrive the message has two links, and they'll paste the whole message to join. You can reword the message or add your own text above or below it, as long as the two links stay exactly as they are: *RacerX* reads only the links. The same buttons stay on their row in the member list.
 
 **iCloud Drive (on a Mac):**
 
