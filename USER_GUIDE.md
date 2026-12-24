@@ -464,7 +464,7 @@ You'll need: two people (or two of your own accounts on two computers), and a cl
 2. Under **Invite**, type the other person's email (the one their Dropbox or Microsoft account uses).
 3. Choose their access: **Read-Write** or **Read-Only**.
 4. Click **Invite**. *RacerX* shares both of the app's folders with them (the app folder read-only, the data folder with the access you chose).
-5. *RacerX* shows a message to send them, with **✉ Email** and **Copy**. Send it: Dropbox and OneDrive don't email them anything themselves. For OneDrive the message has two links, and they'll paste the whole message to join. The same buttons stay on their row in the member list.
+5. *RacerX* shows a message to send them, with **✉ Email** and **Copy**. Send it: Dropbox and OneDrive don't email them anything themselves. For OneDrive the message has two links, and they'll paste the whole message to join. You can reword the message or add your own text above or below it, as long as the two links stay exactly as they are: *RacerX* reads only the links. The same buttons stay on their row in the member list.
 
 **iCloud Drive (on a Mac):**
 
@@ -1229,7 +1229,7 @@ Only cloud apps can be shared: Dropbox, OneDrive, iCloud Drive or a network shar
 *RacerX* shares **both** of the app's folders with them: the app folder read-only, and the data folder as Read-Write or Read-Only. Then it shows a message to send them (**✉ Email** or **Copy**); the same buttons stay on their row as **Invitation:**. Neither Dropbox nor OneDrive emails them.
 
 - **Dropbox:** they join with **Add App** → **Join someone else's app** → **Dropbox** → **Search**.
-- **OneDrive:** the message has two links. They join with **Add App** → **Join someone else's app** → **OneDrive** and paste the whole message.
+- **OneDrive:** the message has two links. They join with **Add App** → **Join someone else's app** → **OneDrive** and paste the whole message. **The wording is yours:** change it or add to it, above or below the links, by email, text or chat; only the two links must arrive unchanged, since *RacerX* reads nothing else. If they paste only part of it, it still works as long as both links are complete.
 
 Invited people show as **Pending** until their account has the folders. If a row says someone has only one of the two folders, the app won't open for them: invite them again to finish, or remove them. Change someone's access with the menu on their row; remove them with the trash icon (**Remove?** → **Yes**).
 
