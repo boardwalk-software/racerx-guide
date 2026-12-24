@@ -1209,7 +1209,7 @@ Each app has a **⋮** menu. What's in it depends on your role and the storage. 
 |---|---|---|
 | **👥 Invite & Manage Users…** | Owner, cloud apps | Sharing, in the pane. For iCloud apps on a Mac: the two folders to share (app folder, then data folder) and **Manage access** for each |
 | **🔄 Sync settings…** | Owner, cloud apps | The app's description, and **Check for changes**: **While in front: every … seconds** (blank is the default: 5 minutes on Dropbox, 10 on OneDrive; 0 means only when the app opens) and **While in the background: every … seconds** (blank or 0 is off, the default). These apply to every device that uses the app. **Save** is gray until you change something |
-| **ℹ️ App info…** | Everyone | When the app was created, its owner, records, where it lives, last sync, its tables and reports, and which design revision this device has. In the pane |
+| **ℹ️ App info…** | Everyone | When the app was created, its owner, its total records, where it lives, last sync, its tables and reports, and which design revision this device has. In the pane |
 | **✏️ Edit name & icon…** | Owner | Rename the app or pick another icon, then **Save**. Everyone it's shared with sees the change after their next sync |
 | **↺ Re-download all data** | Everyone (cloud apps) | Fetches the app's data again and merges it in |
 | **🧰 Schema Editor** | Owner | Design the app |
