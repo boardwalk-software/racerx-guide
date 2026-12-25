@@ -828,7 +828,7 @@ The list shows a table's records as rows, one column per field. Click a row to o
 
 **Sort and filter.** Click a column heading for its menu: **↑ Sort A → Z**, **↓ Sort Z → A**, and a **Filter contains…** box. You can filter several columns at once. A **Filtered** marker shows while any filter is on; click it (or **Clear filters**) to remove them all. Columns that come from a linked record can't be sorted or filtered.
 
-**Columns.** Drag a heading's right edge to resize a column, or drag the heading to move it. The owner chooses which columns show and their starting order in the Schema Editor (**List** tab).
+**Columns.** Each column starts wide enough for its heading and its longest value, and the columns widen to fill the window. Drag a heading's right edge to resize a column, or drag the heading to move it. A width you drag is kept on this device for that table; to go back, click any heading → **Reset column widths**. The owner chooses which columns show and their starting order in the Schema Editor (**List** tab).
 
 **Lookups** show the linked record's name (or whatever the owner chose with **Show as**), not a code.
 
@@ -1142,6 +1142,8 @@ One row per app, with its icon and a status dot (see **What the colors mean** be
 
 - **Notifications**: messages this device has shown you (for example, an app removed by its owner), so you can read one you missed.
 - **Sync Log**: each sync and design change, newest first, with the time. Problems are red, waiting is amber.
+
+Every tab has **Copy**, which copies what the tab shows (with the times), to paste into an email when asking for help.
 - **Errors**: every *RacerX* app error **on this device**, for every app, including apps kept only on this device, newest first. Each shows when, which app (or **General** when it isn't about one app, or the app was deleted), what was being done, and the message. **×3** means it happened three times in a row. Click **More info…** on an error for the technical details. **Copy** copies the errors shown, to send to whoever helps you. Errors are kept 30 days.
 
 **Choosing which apps the Sync Log shows**
